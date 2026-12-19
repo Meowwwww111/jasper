@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Survival classification | Jasper Ng Jing Heng</title>
+  <meta name="description" content="In a dataset of 15,000 records, 375 identifiers had conflicting outcomes. I designed the evaluation so related rows stayed together.">
+  <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/survival-classification.html">
+  <meta name="theme-color" content="#101827">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <nav aria-label="Main navigation">
+        <a href="../#work">Selected work</a>
+        <a href="./">All projects</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="label">08 / Model evaluation</p>
+          <h1>Survival classification</h1>
+          <p class="summary">In a dataset of 15,000 records, 375 identifiers had conflicting outcomes. I designed the evaluation so related rows stayed together.</p>
+          <p class="byline">Classification exercise · 2026</p>
+        </div>
+        <figure><img src="figures/classification.svg" width="500" height="340" alt="Five-fold grouped evaluation on 12,003 training records. Each round uses four folds for fitting and one for validation. The same 2,997 test records stay separate until final evaluation."></figure>
+      </div>
+    </div>
+    <div class="wrap story">
+      <article aria-label="Project story">
+        <section>
+          <h2>A problem hiding in the split</h2>
+          <p>I was comparing models on recorded survival outcomes in a coronary artery disease dataset. Some patient identifiers appeared more than once. I also found exact copies of the input features. A random row split could put near-identical examples on both sides of the test.</p>
+        </section>
+        <section>
+          <h2>Keeping related rows together</h2>
+          <p>I grouped rows linked by a repeated identifier or an exact copy of the cleaned predictors. I kept conflicting labels because the dataset provided no timestamps to establish which record came first. I excluded the identifiers from the model inputs.</p>
+          <p>I set aside 2,997 rows for testing. I used the same five grouped folds on the other 12,003 rows for logistic regression, random forest, histogram gradient boosting and a simple baseline. Each fold learned its own preprocessing from its training data.</p>
+        </section>
+        <section>
+          <h2>What the comparison can tell us</h2>
+          <p>The random forest ranked first on average precision, with gradient boosting very close behind. The dataset lacks a defined follow-up period. The evaluation measures how well the models reproduce these recorded labels. It cannot establish survival over a specific period or support clinical use.</p>
+        </section>
+      </article>
+      <aside aria-label="Project details">
+        <dl>
+          <dt class="label">At a glance</dt>
+          <dd>Preventing duplicated patient records from inflating evaluation scores.</dd>
+          <dt class="label">Tools and methods</dt>
+          <dd>Python · scikit-learn · Grouped cross-validation</dd>
+        </dl>
+      </aside>
+    </div>
+    <nav class="wrap turn" aria-label="More projects">
+      <a rel="prev" href="hdb-resale-prices.html"><span class="label">← Previous</span>HDB resale prices</a>
+      <a rel="next" href="telegram-topic-moderator.html"><span class="label">Next →</span>Telegram topic moderator</a>
+    </nav>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+</body>
+</html>

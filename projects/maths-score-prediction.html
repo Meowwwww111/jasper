@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O-Level maths scores | Jasper Ng Jing Heng</title>
+  <meta name="description" content="Can a model estimate a student’s exam mark and identify students who may need extra support? I tested both questions separately.">
+  <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/maths-score-prediction.html">
+  <meta name="theme-color" content="#101827">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <nav aria-label="Main navigation">
+        <a href="../#work">Selected work</a>
+        <a href="./">All projects</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="label">03 / Machine learning</p>
+          <h1>O-Level maths scores</h1>
+          <p class="summary">Can a model estimate a student’s exam mark and identify students who may need extra support? I tested both questions separately.</p>
+          <p class="byline">Regression exercise · 2026</p>
+        </div>
+        <figure><img src="figures/maths.svg" width="500" height="340" alt="Validation mean absolute error in marks was 3.76 for random forest, 4.72 for gradient boosting and 7.68 for Ridge regression. The selected random forest achieved 3.58 marks on 2,291 held-out test records."></figure>
+      </div>
+    </div>
+    <div class="wrap story">
+      <article aria-label="Project story">
+        <section>
+          <h2>Two ways to be wrong</h2>
+          <p>A prediction of 52 for a student who scores 48 misses by only four marks. Yet it also puts the student on the wrong side of a support threshold of 50. I measured both the size of the errors and how often the model missed students below that threshold.</p>
+        </section>
+        <section>
+          <h2>Choosing the model</h2>
+          <p>I removed 139 duplicate rows and 494 rows with missing or invalid target scores. That left 10,686 training records, 2,290 validation records and 2,291 test records.</p>
+          <p>I tuned Ridge regression, random forest and gradient boosting with five-fold cross-validation on the training data. On validation, the random forest had the lowest root mean squared error and caught the largest share of scores below 50.</p>
+        </section>
+        <section>
+          <h2>Results on unseen records</h2>
+          <p>I refitted the selected model on the combined training and validation sets, then evaluated it once on the held-out test set. The mean absolute error was 3.58 marks out of 100, with an R² of 0.861.</p>
+          <p>The model flagged 77.8% of students who scored below 50. Of the students it flagged, 85.9% actually scored below 50. Those two figures show both who could be missed and how many flags would need a second look.</p>
+        </section>
+      </article>
+      <aside aria-label="Project details">
+        <dl>
+          <dt class="label">At a glance</dt>
+          <dd>Comparing three models on 15,267 labelled exam records.</dd>
+          <dt class="label">Tools and methods</dt>
+          <dd>Python · scikit-learn · Cross-validation</dd>
+        </dl>
+      </aside>
+    </div>
+    <nav class="wrap turn" aria-label="More projects">
+      <a rel="prev" href="llm-study-agent.html"><span class="label">← Previous</span>LLM Study Agent</a>
+      <a rel="next" href="humanoid-robot-imu.html"><span class="label">Next →</span>Humanoid robot motion</a>
+    </nav>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+</body>
+</html>

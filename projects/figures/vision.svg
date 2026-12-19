@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" height="340" role="img" aria-label="Illustrative camera frame with a sphere and a cube, each surrounded by a tracking box with its own dotted motion path.">
+  <rect x="0" y="0" width="500" height="340" fill="#ffffff" rx="0" stroke="none" stroke-width="1"/>
+  <text x="24" y="37" font-family="Arial, sans-serif" fill="#122442" font-size="22" font-weight="600" text-anchor="start">Object tracking</text>
+  <text x="476" y="36" font-family="Arial, sans-serif" fill="#4b607c" font-size="17" font-weight="500" text-anchor="end">Illustration</text>
+  <path d="M24 56H476" stroke="#d6dfed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="24" y="76" width="452" height="239" fill="#f8faff" rx="14" stroke="#d6dfed" stroke-width="1.6"/>
+  <circle cx="62" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="62" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="62" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="62" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="62" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="62" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="62" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="94" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="94" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="94" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="94" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="94" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="94" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="94" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="126" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="126" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="126" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="126" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="126" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="126" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="126" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="158" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="158" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="158" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="158" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="158" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="158" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="158" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="190" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="190" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="190" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="190" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="190" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="190" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="190" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="222" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="222" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="222" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="222" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="222" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="222" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="222" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="254" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="254" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="254" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="254" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="254" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="254" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="254" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="286" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="286" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="286" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="286" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="286" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="286" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="286" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="318" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="318" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="318" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="318" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="318" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="318" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="318" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="350" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="350" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="350" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="350" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="350" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="350" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="350" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="382" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="382" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="382" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="382" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="382" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="382" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="382" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="414" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="414" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="414" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="414" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="414" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="414" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="414" cy="286" r="1.3" fill="#d7dfef"/>
+  <circle cx="446" cy="94" r="1.3" fill="#d7dfef"/>
+  <circle cx="446" cy="126" r="1.3" fill="#d7dfef"/>
+  <circle cx="446" cy="158" r="1.3" fill="#d7dfef"/>
+  <circle cx="446" cy="190" r="1.3" fill="#d7dfef"/>
+  <circle cx="446" cy="222" r="1.3" fill="#d7dfef"/>
+  <circle cx="446" cy="254" r="1.3" fill="#d7dfef"/>
+  <circle cx="446" cy="286" r="1.3" fill="#d7dfef"/>
+  <path d="M59 268C118 261 158 221 195 181" stroke="#4c5ad2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 7"/>
+  <circle cx="59" cy="268" r="5" fill="#b7c1ef"/>
+  <circle cx="100" cy="257" r="6" fill="#99a6e9"/>
+  <circle cx="136" cy="235" r="7" fill="#7382db"/>
+  <circle cx="195" cy="181" r="41" fill="#4c5ad2"/>
+  <circle cx="184" cy="170" r="20" fill="#7381df"/>
+  <path d="M154 123h-17v17 M236 123h17v17 M137 222v17h17 M253 222v17h-17" stroke="#4c5ad2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="137" y="110" font-family="Arial, sans-serif" fill="#4c5ad2" font-size="18" font-weight="600" text-anchor="start">Object A</text>
+  <path d="M422 110C408 154 387 179 353 207" stroke="#087e83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="4 7"/>
+  <circle cx="422" cy="110" r="5" fill="#a1d6d2"/>
+  <circle cx="411" cy="137" r="6" fill="#73bfbd"/>
+  <circle cx="394" cy="163" r="7" fill="#41a8a9"/>
+  <path d="M315 190L353 171L391 190L353 209Z" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#8bdbd3"/>
+  <path d="M315 190V230L353 249V209Z" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#32aaa8"/>
+  <path d="M391 190V230L353 249V209Z" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#087e83"/>
+  <path d="M319 158h-17v17 M387 158h17v17 M302 245v17h17 M404 245v17h-17" stroke="#087e83" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="302" y="289" font-family="Arial, sans-serif" fill="#087e83" font-size="18" font-weight="600" text-anchor="start">Object B</text>
+</svg>

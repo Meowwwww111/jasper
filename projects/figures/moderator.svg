@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" role="img" aria-label="Telegram moderation allows links and media in selected topics, removes its own guidance automatically and ignores other topics." font-family="Arial, sans-serif" height="340">
+  <rect x="0" y="0" width="500" height="340" rx="0" fill="#f7f9ff" stroke="none" stroke-width="1.5"/>
+  <circle cx="44" cy="42" r="22" fill="#4c5ad2"/>
+  <path d="M30 41l27 -11 -6 25 -10 -8 10 -11 -14 9Z" fill="#ffffff"/>
+  <text x="79" y="50" fill="#162747" font-size="25" font-weight="700" text-anchor="start">Telegram topic rules</text>
+  <path d="M187 153H201Q213 153 213 141V111Q213 99 225 99H244M213 141V181Q213 193 225 193H244M187 283H244" stroke="#97a7cf" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 93l10 6 -10 6Z" fill="#788cbc"/>
+  <path d="M234 187l10 6 -10 6Z" fill="#788cbc"/>
+  <path d="M234 277l10 6 -10 6Z" fill="#788cbc"/>
+  <rect x="22" y="127" width="165" height="52" rx="15" fill="#4c5ad2" stroke="none" stroke-width="1.5"/>
+  <text x="104" y="160" fill="#ffffff" font-size="19" font-weight="700" text-anchor="middle">Selected topic</text>
+  <rect x="22" y="257" width="165" height="52" rx="15" fill="#e9edff" stroke="none" stroke-width="1.5"/>
+  <text x="104" y="290" fill="#162747" font-size="19" font-weight="700" text-anchor="middle">Other topics</text>
+  <rect x="247" y="61" width="231" height="76" rx="16" fill="#ffffff" stroke="#dce3f4" stroke-width="1.5"/>
+  <circle cx="279" cy="99" r="20" fill="#e0f6f2"/>
+  <text x="308" y="96" fill="#162747" font-size="18" font-weight="700" text-anchor="start">Links and media</text>
+  <text x="308" y="119" fill="#087e83" font-size="18" font-weight="400" text-anchor="start">Allowed</text>
+  <rect x="247" y="155" width="231" height="76" rx="16" fill="#ffffff" stroke="#dce3f4" stroke-width="1.5"/>
+  <circle cx="279" cy="193" r="20" fill="#e9edff"/>
+  <text x="308" y="190" fill="#162747" font-size="18" font-weight="700" text-anchor="start">Bot guidance</text>
+  <text x="308" y="213" fill="#4c5ad2" font-size="18" font-weight="400" text-anchor="start">Auto-deleted</text>
+  <rect x="247" y="245" width="231" height="76" rx="16" fill="#ffffff" stroke="#dce3f4" stroke-width="1.5"/>
+  <circle cx="279" cy="283" r="20" fill="#eef2fa"/>
+  <text x="308" y="280" fill="#162747" font-size="18" font-weight="700" text-anchor="start">No moderation</text>
+  <text x="308" y="303" fill="#536382" font-size="18" font-weight="400" text-anchor="start">Ignored by bot</text>
+  <path d="M269 99l7 7 13 -15" stroke="#087e83" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M279 182a11 11 0 1 0 0.01 0M279 186v8l5 3" stroke="#4c5ad2" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M268 283h21m-8 -8 8 8 -8 8" stroke="#536382" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

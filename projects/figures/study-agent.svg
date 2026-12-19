@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" role="img" aria-label="Illustrative Study Agent exchange. A learner asks what a token is. The tutor explains that a token may be a word or a part of a word and links to the relevant course excerpt." font-family="Arial, Helvetica, sans-serif" height="340">
+  <rect x="0" y="0" width="500" height="340" fill="#ffffff" rx="0"/>
+  <text x="26" y="41" fill="#13213b" font-size="26" font-weight="700" text-anchor="start">Studying with sources</text>
+  <text x="474" y="40" fill="#465770" font-size="17" font-weight="700" text-anchor="end">Example</text>
+  <rect x="26" y="64" width="448" height="91" fill="#f4f6fb" rx="13"/>
+  <rect x="40" y="78" width="4" height="62" fill="#4c5ad2" rx="2"/>
+  <text x="58" y="93" fill="#4c5ad2" font-size="17" font-weight="700" text-anchor="start">Course excerpt</text>
+  <text x="58" y="124" fill="#13213b" font-size="18" font-weight="400" text-anchor="start">A token can be a</text>
+  <rect x="198" y="104" width="208" height="27" fill="#dce2ff" rx="4"/>
+  <text x="203" y="124" fill="#13213b" font-size="18" font-weight="700" text-anchor="start">word or part of a word.</text>
+  <path d="M48 168v18l-6 -6m6 6 6 -6" fill="none" stroke="#4c5ad2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="268" y="167" width="206" height="42" fill="#4c5ad2" rx="16"/>
+  <text x="371" y="195" fill="white" font-size="19" font-weight="700" text-anchor="middle">What is a token?</text>
+  <rect x="26" y="199" width="124" height="27" fill="#e0f5f2" rx="7"/>
+  <text x="88" y="218" fill="#087e83" font-size="17" font-weight="700" text-anchor="middle">Study agent</text>
+  <text x="26" y="252" fill="#13213b" font-size="19" font-weight="400" text-anchor="start">A unit of text. It might be a whole word</text>
+  <text x="26" y="277" fill="#13213b" font-size="19" font-weight="400" text-anchor="start">or just part of one.</text>
+  <path d="M27 297h16v18H27z M31 303h8m-8 5h5" fill="none" stroke="#4c5ad2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="314" fill="#4c5ad2" font-size="17" font-weight="700" text-anchor="start">The answer cites the course excerpt.</text>
+</svg>

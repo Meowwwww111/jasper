@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" role="img" aria-label="SG Everyday Deals filters local offers by category and area, checks expiry dates and links to the original source." font-family="Arial, sans-serif" height="340">
+  <rect x="0" y="0" width="500" height="340" rx="0" fill="#f7f9ff" stroke="none" stroke-width="1.5"/>
+  <text x="27" y="47" fill="#162747" font-size="26" font-weight="700" text-anchor="start">Find a local offer</text>
+  <rect x="26" y="69" width="217" height="54" rx="15" fill="#ffffff" stroke="#d7deef" stroke-width="1.5"/>
+  <rect x="257" y="69" width="217" height="54" rx="15" fill="#ffffff" stroke="#d7deef" stroke-width="1.5"/>
+  <path d="M49 85h11l12 12 -12 12 -12 -12Z" stroke="#4c5ad2" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="55" cy="92" r="2.5" fill="#4c5ad2"/>
+  <path d="M291 109Q270 84 291 84Q312 84 291 109Z" stroke="#087e83" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="291" cy="94" r="3.5" fill="#087e83"/>
+  <text x="87" y="103" fill="#162747" font-size="20" font-weight="700" text-anchor="start">Category</text>
+  <text x="320" y="103" fill="#162747" font-size="20" font-weight="700" text-anchor="start">Area</text>
+  <path d="M208 94l6 6 6 -6" stroke="#536382" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M439 94l6 6 6 -6" stroke="#536382" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="26" y="155" width="448" height="159" rx="20" fill="#e4e9f8" stroke="none" stroke-width="1.5"/>
+  <rect x="26" y="150" width="448" height="159" rx="20" fill="#162747" stroke="none" stroke-width="1.5"/>
+  <path d="M46 150H209V309H46Q26 309 26 289V170Q26 150 46 150Z" fill="#4c5ad2"/>
+  <circle cx="209" cy="150" r="12" fill="#f7f9ff"/>
+  <circle cx="209" cy="309" r="12" fill="#f7f9ff"/>
+  <path d="M209 171v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 184v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 197v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 210v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 223v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 236v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 249v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 262v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 275v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 288v5" stroke="#c4cdfd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M79 205H151L162 272H68Z" fill="#ffffff"/>
+  <path d="M151 205L162 272H178L165 205Z" fill="#a3aefc"/>
+  <path d="M99 213V198A16 16 0 0 1 131 198V213" stroke="#162747" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M103 253l24 -24" stroke="#087e83" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="105" cy="231" r="5" fill="#087e83"/>
+  <circle cx="125" cy="251" r="5" fill="#087e83"/>
+  <path d="M60 179l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3Z" fill="#81f2d7"/>
+  <circle cx="172" cy="184" r="4" fill="#b4beff"/>
+  <text x="235" y="193" fill="#ffffff" font-size="23" font-weight="700" text-anchor="start">Matching offers</text>
+  <path d="M236 229l6 6 12 -14M237 274l16 -16m-14 0h14v14" stroke="#7de0cf" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267" y="235" fill="#eaf1ff" font-size="19" font-weight="400" text-anchor="start">Expiry check</text>
+  <text x="267" y="274" fill="#eaf1ff" font-size="19" font-weight="400" text-anchor="start">Original source</text>
+</svg>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ chatbot | Jasper Ng Jing Heng</title>
+  <meta name="description" content="I built a chat widget that finds an existing FAQ answer even when the visitor uses different words from the original question.">
+  <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/semantic-faq-chatbot.html">
+  <meta name="theme-color" content="#101827">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <nav aria-label="Main navigation">
+        <a href="../#work">Selected work</a>
+        <a href="./">All projects</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="label">05 / Semantic search</p>
+          <h1>FAQ chatbot</h1>
+          <p class="summary">I built a chat widget that finds an existing FAQ answer even when the visitor uses different words from the original question.</p>
+          <p class="byline">Independent project · 2026</p>
+        </div>
+        <figure><img src="figures/faq.svg" width="500" height="340" alt="Example semantic search. FAISS links Can I track my parcel? to Where is my order? and retrieves the saved answer."></figure>
+      </div>
+    </div>
+    <div class="wrap story">
+      <article aria-label="Project story">
+        <section>
+          <h2>The wording problem</h2>
+          <p>Imagine a visitor types “Can I get my money back?” while a website lists “What is your refund policy?” The two questions have very little vocabulary in common, but they point to the same answer.</p>
+        </section>
+        <section>
+          <h2>Finding a match</h2>
+          <p>I used a sentence transformer to turn each FAQ question into a vector, a numerical representation of its meaning. FAISS indexes those vectors so the application can search them efficiently.</p>
+          <p>When a visitor asks something, the Flask API encodes the new question with the same model and searches for a nearby vector. The chat widget displays the answer associated with that FAQ entry.</p>
+        </section>
+        <section>
+          <h2>Separating search from writing</h2>
+          <p>I also experimented with open-source conversational models to rephrase the retrieved answer. Separating these steps makes debugging easier. If the wrong FAQ comes back, I can inspect the match. If the right FAQ comes back but the reply changes its meaning, I can inspect the rephrasing step.</p>
+        </section>
+      </article>
+      <aside aria-label="Project details">
+        <dl>
+          <dt class="label">At a glance</dt>
+          <dd>Finding a matching answer by meaning instead of exact wording.</dd>
+          <dt class="label">Tools and methods</dt>
+          <dd>Python · Flask · Sentence Transformers · FAISS</dd>
+        </dl>
+        <a href="https://www.linkedin.com/feed/update/urn:li:activity:7491199912676794368/" target="_blank" rel="noopener noreferrer">See the chatbot demo <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+    <nav class="wrap turn" aria-label="More projects">
+      <a rel="prev" href="humanoid-robot-imu.html"><span class="label">← Previous</span>Humanoid robot motion</a>
+      <a rel="next" href="vision-and-automation.html"><span class="label">Next →</span>Vision and automation</a>
+    </nav>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+</body>
+</html>

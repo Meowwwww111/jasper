@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wayfarer travel claims | Jasper Ng Jing Heng</title>
+  <meta name="description" content="I built a workflow that lets a reviewer trace a travel allowance calculation back to the claim and the policy that governs it.">
+  <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/wayfarer.html">
+  <meta name="theme-color" content="#101827">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <nav aria-label="Main navigation">
+        <a href="../#work">Selected work</a>
+        <a href="./">All projects</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="label">01 / Document processing</p>
+          <h1>Wayfarer travel claims</h1>
+          <p class="summary">I built a workflow that lets a reviewer trace a travel allowance calculation back to the claim and the policy that governs it.</p>
+          <p class="byline">AIAP team case study · 2026</p>
+        </div>
+        <figure><img src="figures/wayfarer.svg" width="500" height="340" alt="The Azure workflow matched 26, 28 and 30 claim amounts in successive runs on the same 30 fictional development claims, before any human correction."></figure>
+      </div>
+    </div>
+    <div class="wrap story">
+      <article aria-label="Project story">
+        <section>
+          <h2>Which document supports this amount?</h2>
+          <p>A tour leader submits a claim with supporting documents. Before approving it, a reviewer needs to know which details came from the claim, which policy applies and how those facts lead to a payment amount. A single generated answer makes those checks difficult.</p>
+        </section>
+        <section>
+          <h2>My part of the team project</h2>
+          <p>I built the retrieval-augmented generation (RAG) workflow. My teammates built a tool-using agent and a rules-only baseline so we could compare three approaches to the same task.</p>
+          <p>The workflow takes PDFs from email or Google Drive and selects relevant claim and policy passages. Azure OpenAI extracts the requested fields with supporting quotes. The software checks the quotes against the source text and flags discrepancies for review.</p>
+          <p>Python applies the allowance rules. The reviewer can inspect the original PDF alongside the extracted fields in the React interface, then approve the batch for Excel export.</p>
+        </section>
+        <section>
+          <h2>What the tests showed</h2>
+          <p>Across three versions, the workflow matched 26, 28 and finally all 30 expected amounts before human correction. The rules-only baseline also got all 30 right. We used the same fictional claims during development, so these results tell us how the versions compared on familiar examples. Performance on unseen claims remains an open question.</p>
+          <p>In a separate six-case experiment, shorter citation references and changes to how we handled missing values reduced token use from 7,695 to 4,019. The revised run cited all 32 expected facts correctly.</p>
+        </section>
+      </article>
+      <aside aria-label="Project details">
+        <dl>
+          <dt class="label">At a glance</dt>
+          <dd>Checking extracted claim amounts against the original PDFs.</dd>
+          <dt class="label">Tools and methods</dt>
+          <dd>Python · Azure OpenAI · React · SQLite</dd>
+        </dl>
+      </aside>
+    </div>
+    <nav class="wrap turn" aria-label="More projects">
+      <a rel="prev" href="3d-portfolio.html"><span class="label">← Previous</span>3D portfolio preview</a>
+      <a rel="next" href="llm-study-agent.html"><span class="label">Next →</span>LLM Study Agent</a>
+    </nav>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+</body>
+</html>

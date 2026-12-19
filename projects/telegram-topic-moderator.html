@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telegram topic moderator | Jasper Ng Jing Heng</title>
+  <meta name="description" content="I built a bot for Telegram groups where people share resources in one topic and discuss them in another.">
+  <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/telegram-topic-moderator.html">
+  <meta name="theme-color" content="#101827">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <nav aria-label="Main navigation">
+        <a href="../#work">Selected work</a>
+        <a href="./">All projects</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="label">09 / Automation</p>
+          <h1>Telegram topic moderator</h1>
+          <p class="summary">I built a bot for Telegram groups where people share resources in one topic and discuss them in another.</p>
+          <p class="byline">Community tool · 2026</p>
+        </div>
+        <figure><img src="figures/moderator.svg" width="500" height="340" alt="Telegram moderation allows links and media in selected topics, removes its own guidance automatically and ignores other topics."></figure>
+      </div>
+    </div>
+    <div class="wrap story">
+      <article aria-label="Project story">
+        <section>
+          <h2>Making shared resources easier to find</h2>
+          <p>In an active group, a useful link can disappear under a long discussion. I wanted a resource topic where members could still share documents, photos and links without having to search through every reply.</p>
+        </section>
+        <section>
+          <h2>One rule, applied in one place</h2>
+          <p>A Flask webhook receives each update. The bot first checks the group and topic. It ignores other conversations, service events and bot messages. In a configured resource topic it keeps messages with a link or supported media.</p>
+          <p>For example, a PDF with a caption stays in the resource topic. If someone posts a plain-text follow-up there, the bot removes it and briefly points the author towards general chat.</p>
+        </section>
+        <section>
+          <h2>Cleaning up after the bot</h2>
+          <p>A reminder on every removed message could clutter the same topic. I used Cloud Tasks to schedule removal of the bot’s own notice after about eight seconds. That lets the webhook respond immediately. I packaged the service with Docker for Cloud Run.</p>
+        </section>
+      </article>
+      <aside aria-label="Project details">
+        <dl>
+          <dt class="label">At a glance</dt>
+          <dd>Keeping resource topics open to links and media while directing chat elsewhere.</dd>
+          <dt class="label">Tools and methods</dt>
+          <dd>Python · Flask · Docker · Cloud Tasks</dd>
+        </dl>
+      </aside>
+    </div>
+    <nav class="wrap turn" aria-label="More projects">
+      <a rel="prev" href="survival-classification.html"><span class="label">← Previous</span>Survival classification</a>
+      <a rel="next" href="sg-everyday-deals.html"><span class="label">Next →</span>SG Everyday Deals</a>
+    </nav>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HDB resale prices | Jasper Ng Jing Heng</title>
+  <meta name="description" content="I built a pipeline to estimate Singapore HDB resale prices from transaction records, including floor area, location, storey and remaining lease.">
+  <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/hdb-resale-prices.html">
+  <meta name="theme-color" content="#101827">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <nav aria-label="Main navigation">
+        <a href="../#work">Selected work</a>
+        <a href="./">All projects</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="label">07 / Regression</p>
+          <h1>HDB resale prices</h1>
+          <p class="summary">I built a pipeline to estimate Singapore HDB resale prices from transaction records, including floor area, location, storey and remaining lease.</p>
+          <p class="byline">Machine learning exercise · 2026</p>
+        </div>
+        <figure><img src="figures/hdb.svg" width="500" height="340" alt="Illustrative flat features. Storeys 7 to 9 have midpoint 8. A remaining lease of 65 years and 3 months becomes 783 months."></figure>
+      </div>
+    </div>
+    <div class="wrap story">
+      <article aria-label="Project story">
+        <section>
+          <h2>Making records comparable</h2>
+          <p>Two listings can describe the same type of flat in different words. One row might say “FOUR ROOM” and another “4 ROOM”. I standardised these labels and removed duplicates before comparing prices.</p>
+        </section>
+        <section>
+          <h2>Turning text into useful numbers</h2>
+          <p>A listing on floors 7 to 9 becomes a midpoint of 8. A remaining lease of 65 years and 3 months becomes 783 months. These transformations let a model compare storey ranges and lease durations directly.</p>
+          <p>I used different preprocessing steps for different types of input. I scaled numerical measurements, encoded flat types in order and represented categories such as town separately. That way a town identifier never becomes an accidental ranking.</p>
+        </section>
+        <section>
+          <h2>Testing whether regularisation helps</h2>
+          <p>I used linear regression as a reference and compared it with Ridge and Lasso. Both can reduce the influence of noisy features. Lasso can also reduce a coefficient to zero.</p>
+          <p>I used five-fold grid search to tune the penalty strength. The pipeline selects a model using validation R² and reserves a separate test split for the final evaluation.</p>
+        </section>
+      </article>
+      <aside aria-label="Project details">
+        <dl>
+          <dt class="label">At a glance</dt>
+          <dd>Turning lease terms and storey ranges into features for price prediction.</dd>
+          <dt class="label">Tools and methods</dt>
+          <dd>Python · scikit-learn · GridSearchCV</dd>
+        </dl>
+      </aside>
+    </div>
+    <nav class="wrap turn" aria-label="More projects">
+      <a rel="prev" href="vision-and-automation.html"><span class="label">← Previous</span>Vision and automation</a>
+      <a rel="next" href="survival-classification.html"><span class="label">Next →</span>Survival classification</a>
+    </nav>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+</body>
+</html>

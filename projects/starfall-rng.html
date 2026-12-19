@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starfall RNG | Jasper Ng Jing Heng</title>
+  <meta name="description" content="I built a playable prototype in which players summon companions, explore two worlds and battle enemies together.">
+  <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/starfall-rng.html">
+  <meta name="theme-color" content="#101827">
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <nav aria-label="Main navigation">
+        <a href="../#work">Selected work</a>
+        <a href="./">All projects</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div>
+          <p class="label">11 / Game development</p>
+          <h1>Starfall RNG</h1>
+          <p class="summary">I built a playable prototype in which players summon companions, explore two worlds and battle enemies together.</p>
+          <p class="byline">Roblox prototype · 2026</p>
+        </div>
+        <figure><img src="figures/starfall.svg" width="500" height="340" alt="Concept illustration of two floating block worlds. Starfall RNG includes two worlds, ten companions and six enemy types."></figure>
+      </div>
+    </div>
+    <div class="wrap story">
+      <article aria-label="Project story">
+        <section>
+          <h2>From a random draw to a companion</h2>
+          <p>I wanted the result of a random draw to be visible in the world. A summoned companion follows the player, approaches an enemy and attacks. The ten companions have different shapes, colours, equipment and effects.</p>
+        </section>
+        <section>
+          <h2>Building the worlds in code</h2>
+          <p>Luau scripts construct Starfall Village and Eclipse Wastes when the server starts. The maps include paths, safe areas, summoning arches, shops, portals and boss arenas. The companions use articulated low-poly parts so their arms and weapons can move during combat.</p>
+        </section>
+        <section>
+          <h2>Where combat happens</h2>
+          <p>The server tracks enemy health, movement, attacks and respawns across six enemy types. A boss signals its area attack before it lands, giving players a chance to react. Keeping these decisions on the server gives players in the same fight a shared outcome.</p>
+          <p>Starfall RNG is the working title of the AnimeRNG prototype.</p>
+        </section>
+      </article>
+      <aside aria-label="Project details">
+        <dl>
+          <dt class="label">At a glance</dt>
+          <dd>Two worlds, ten companions and a combat system built in Luau.</dd>
+          <dt class="label">Tools and methods</dt>
+          <dd>Luau · Roblox Studio · Rojo</dd>
+        </dl>
+      </aside>
+    </div>
+    <nav class="wrap turn" aria-label="More projects">
+      <a rel="prev" href="sg-everyday-deals.html"><span class="label">← Previous</span>SG Everyday Deals</a>
+      <a rel="next" href="3d-portfolio.html"><span class="label">Next →</span>3D portfolio preview</a>
+    </nav>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+</body>
+</html>

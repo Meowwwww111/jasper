@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" role="img" aria-label="The Azure workflow matched 26, 28 and 30 claim amounts in successive runs on the same 30 fictional development claims, before any human correction." font-family="Arial, Helvetica, sans-serif" height="340">
+  <rect x="0" y="0" width="500" height="340" fill="#ffffff" rx="0"/>
+  <text x="26" y="41" fill="#13213b" font-size="25" font-weight="700" text-anchor="start">Exact matches before correction</text>
+  <text x="26" y="69" fill="#465770" font-size="18" font-weight="400" text-anchor="start">Three runs on the same 30 fictional claims</text>
+  <path d="M26 86H474" fill="none" stroke="#dce3ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="95" y="116" fill="#4c5ad2" font-size="18" font-weight="700" text-anchor="middle">Azure v1</text>
+  <circle cx="45" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="65" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="85" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="105" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="125" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="145" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="45" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="65" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="85" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="105" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="125" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="145" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="45" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="65" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="85" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="105" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="125" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="145" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="45" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="65" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="85" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="105" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="125" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="145" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="45" cy="219" r="7.1" fill="#4c5ad2"/>
+  <circle cx="65" cy="219" r="7.1" fill="#4c5ad2"/>
+  <circle cx="85" cy="219" r="7.1" fill="#d5ddeb"/>
+  <circle cx="105" cy="219" r="7.1" fill="#d5ddeb"/>
+  <circle cx="125" cy="219" r="7.1" fill="#d5ddeb"/>
+  <circle cx="145" cy="219" r="7.1" fill="#d5ddeb"/>
+  <text x="92" y="262" fill="#13213b" font-size="32" font-weight="700" text-anchor="end">26</text>
+  <text x="98" y="261" fill="#465770" font-size="18" font-weight="400" text-anchor="start">/ 30</text>
+  <text x="250" y="116" fill="#4c5ad2" font-size="18" font-weight="700" text-anchor="middle">Azure v2</text>
+  <circle cx="200" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="220" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="240" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="260" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="280" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="300" cy="139" r="7.1" fill="#4c5ad2"/>
+  <circle cx="200" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="220" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="240" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="260" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="280" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="300" cy="159" r="7.1" fill="#4c5ad2"/>
+  <circle cx="200" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="220" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="240" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="260" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="280" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="300" cy="179" r="7.1" fill="#4c5ad2"/>
+  <circle cx="200" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="220" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="240" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="260" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="280" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="300" cy="199" r="7.1" fill="#4c5ad2"/>
+  <circle cx="200" cy="219" r="7.1" fill="#4c5ad2"/>
+  <circle cx="220" cy="219" r="7.1" fill="#4c5ad2"/>
+  <circle cx="240" cy="219" r="7.1" fill="#4c5ad2"/>
+  <circle cx="260" cy="219" r="7.1" fill="#4c5ad2"/>
+  <circle cx="280" cy="219" r="7.1" fill="#d5ddeb"/>
+  <circle cx="300" cy="219" r="7.1" fill="#d5ddeb"/>
+  <text x="247" y="262" fill="#13213b" font-size="32" font-weight="700" text-anchor="end">28</text>
+  <text x="253" y="261" fill="#465770" font-size="18" font-weight="400" text-anchor="start">/ 30</text>
+  <text x="405" y="116" fill="#087e83" font-size="18" font-weight="700" text-anchor="middle">Azure v3</text>
+  <circle cx="355" cy="139" r="7.1" fill="#087e83"/>
+  <circle cx="375" cy="139" r="7.1" fill="#087e83"/>
+  <circle cx="395" cy="139" r="7.1" fill="#087e83"/>
+  <circle cx="415" cy="139" r="7.1" fill="#087e83"/>
+  <circle cx="435" cy="139" r="7.1" fill="#087e83"/>
+  <circle cx="455" cy="139" r="7.1" fill="#087e83"/>
+  <circle cx="355" cy="159" r="7.1" fill="#087e83"/>
+  <circle cx="375" cy="159" r="7.1" fill="#087e83"/>
+  <circle cx="395" cy="159" r="7.1" fill="#087e83"/>
+  <circle cx="415" cy="159" r="7.1" fill="#087e83"/>
+  <circle cx="435" cy="159" r="7.1" fill="#087e83"/>
+  <circle cx="455" cy="159" r="7.1" fill="#087e83"/>
+  <circle cx="355" cy="179" r="7.1" fill="#087e83"/>
+  <circle cx="375" cy="179" r="7.1" fill="#087e83"/>
+  <circle cx="395" cy="179" r="7.1" fill="#087e83"/>
+  <circle cx="415" cy="179" r="7.1" fill="#087e83"/>
+  <circle cx="435" cy="179" r="7.1" fill="#087e83"/>
+  <circle cx="455" cy="179" r="7.1" fill="#087e83"/>
+  <circle cx="355" cy="199" r="7.1" fill="#087e83"/>
+  <circle cx="375" cy="199" r="7.1" fill="#087e83"/>
+  <circle cx="395" cy="199" r="7.1" fill="#087e83"/>
+  <circle cx="415" cy="199" r="7.1" fill="#087e83"/>
+  <circle cx="435" cy="199" r="7.1" fill="#087e83"/>
+  <circle cx="455" cy="199" r="7.1" fill="#087e83"/>
+  <circle cx="355" cy="219" r="7.1" fill="#087e83"/>
+  <circle cx="375" cy="219" r="7.1" fill="#087e83"/>
+  <circle cx="395" cy="219" r="7.1" fill="#087e83"/>
+  <circle cx="415" cy="219" r="7.1" fill="#087e83"/>
+  <circle cx="435" cy="219" r="7.1" fill="#087e83"/>
+  <circle cx="455" cy="219" r="7.1" fill="#087e83"/>
+  <text x="402" y="262" fill="#13213b" font-size="32" font-weight="700" text-anchor="end">30</text>
+  <text x="408" y="261" fill="#465770" font-size="18" font-weight="400" text-anchor="start">/ 30</text>
+  <path d="M26 284H474" fill="none" stroke="#dce3ef" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="37" cy="309" r="6" fill="#4c5ad2"/>
+  <circle cx="52" cy="309" r="6" fill="#087e83"/>
+  <text x="70" y="315" fill="#465770" font-size="18" font-weight="400" text-anchor="start">Matched amount</text>
+  <circle cx="263" cy="309" r="6" fill="#d5ddeb"/>
+  <text x="280" y="315" fill="#465770" font-size="18" font-weight="400" text-anchor="start">No match</text>
+</svg>

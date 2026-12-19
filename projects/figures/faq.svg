@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" height="340" role="img" aria-label="Example semantic search. FAISS links Can I track my parcel? to Where is my order? and retrieves the saved answer.">
+  <rect x="0" y="0" width="500" height="340" fill="#ffffff" rx="0" stroke="none" stroke-width="1"/>
+  <text x="24" y="37" font-family="Arial, sans-serif" fill="#122442" font-size="22" font-weight="600" text-anchor="start">Semantic search</text>
+  <text x="476" y="36" font-family="Arial, sans-serif" fill="#4b607c" font-size="17" font-weight="500" text-anchor="end">Example questions</text>
+  <path d="M24 56H476" stroke="#d6dfed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="25" y="77" width="400" height="70" fill="#e4e8ff" rx="17" stroke="none" stroke-width="1"/>
+  <path d="M42 141L42 159L66 143Z" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#e4e8ff"/>
+  <circle cx="61" cy="112" r="20" fill="#4c5ad2"/>
+  <text x="61" y="120" font-family="Arial, sans-serif" fill="#fff" font-size="24" font-weight="700" text-anchor="middle">?</text>
+  <text x="96" y="119" font-family="Arial, sans-serif" fill="#122442" font-size="23" font-weight="600" text-anchor="start">Can I track my parcel?</text>
+  <path d="M268 147V168Q268 174 274 174H430Q452 174 452 196V215 M443 206L452 215L461 206" stroke="#087e83" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="77" y="189" font-family="Arial, sans-serif" fill="#087e83" font-size="18" font-weight="700" text-anchor="start">FAISS</text>
+  <text x="77" y="211" font-family="Arial, sans-serif" fill="#4b607c" font-size="18" font-weight="500" text-anchor="start">Closest question</text>
+  <rect x="251" y="193.0" width="5" height="12" fill="#4c5ad2" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="261" y="186.5" width="5" height="25" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="271" y="190.5" width="5" height="17" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="281" y="183.5" width="5" height="31" fill="#4c5ad2" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="291" y="194.0" width="5" height="10" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="301" y="189.5" width="5" height="19" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="311" y="186.0" width="5" height="26" fill="#4c5ad2" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="321" y="192.0" width="5" height="14" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="331" y="189.5" width="5" height="19" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="341" y="194.5" width="5" height="9" fill="#4c5ad2" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="351" y="186.5" width="5" height="25" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="361" y="192.5" width="5" height="13" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="371" y="189.0" width="5" height="20" fill="#4c5ad2" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="381" y="185.0" width="5" height="28" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="391" y="193.0" width="5" height="12" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="401" y="189.5" width="5" height="19" fill="#4c5ad2" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="411" y="194.5" width="5" height="9" fill="#087e83" rx="2.5" stroke="none" stroke-width="1"/>
+  <rect x="75" y="231" width="400" height="82" fill="#d6f3f0" rx="17" stroke="none" stroke-width="1"/>
+  <path d="M430 238L457 219L457 238Z" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#d6f3f0"/>
+  <circle cx="111" cy="272" r="20" fill="#087e83"/>
+  <path d="M101 272L108 279L121 265" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="147" y="266" font-family="Arial, sans-serif" fill="#122442" font-size="23" font-weight="600" text-anchor="start">Where is my order?</text>
+  <text x="147" y="292" font-family="Arial, sans-serif" fill="#4b607c" font-size="18" font-weight="500" text-anchor="start">Return the saved answer</text>
+</svg>
