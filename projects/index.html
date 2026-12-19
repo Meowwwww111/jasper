@@ -3,155 +3,167 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>All projects | Jasper Ng Jing Heng</title>
+  <title>All projects | Jasper Ng</title>
   <meta name="description" content="I build tools for reading documents, learning from data and working with physical systems. Here’s how twelve of my projects work.">
   <link rel="canonical" href="https://meowwwww111.github.io/jasper/projects/">
-  <meta name="theme-color" content="#101827">
-  <link rel="stylesheet" href="projects.css">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="projects.css?v=jn01">
+  <link rel="stylesheet" href="figures.css">
+  <script defer src="projects.js"></script>
 </head>
 <body class="directory">
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="wrap">
-      <a class="brand" href="../" aria-label="Jasper Ng, home"><span aria-hidden="true">JN</span>Jasper Ng</a>
+      <a class="brand" href="../index.html" aria-label="Jasper Ng, home">
+        <img src="../assets/mark.svg" alt="" width="52" height="34">
+      </a>
       <nav aria-label="Main navigation">
-        <a href="../#work">Selected work</a>
-        <a href="./" aria-current="page">All projects</a>
-        <a href="../#contact">Contact</a>
+        <a href="../index.html#work">Work</a>
+        <a href="index.html" aria-current="page">All projects</a>
+        <a href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
   <main id="main">
     <div class="hero">
       <div class="wrap">
-        <p class="label">Jasper Ng · Project collection</p>
-        <h1>All projects</h1>
+        <h1>All projects<span aria-hidden="true">.</span></h1>
         <p class="summary">I build tools for reading documents, learning from data and working with physical systems. Here’s how twelve of my projects work.</p>
       </div>
     </div>
+    <div class="wrap filters" role="group" aria-label="Filter projects" hidden>
+      <button type="button" value="all" aria-pressed="true">All</button>
+      <button type="button" value="ai" aria-pressed="false">AI applications</button>
+      <button type="button" value="data" aria-pressed="false">Data science</button>
+      <button type="button" value="robotics" aria-pressed="false">Robotics &amp; vision</button>
+      <button type="button" value="software" aria-pressed="false">Software</button>
+      <span role="status"></span>
+    </div>
     <ol class="wrap grid">
-      <li>
+      <li data-topic="ai">
         <a class="project" href="wayfarer.html">
           <img src="figures/wayfarer.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">01 / Document processing</p>
-            <h2>Wayfarer travel claims <span aria-hidden="true">→</span></h2>
+            <h2>Wayfarer travel claims <span aria-hidden="true">↗</span></h2>
             <p>Checking extracted claim amounts against the original PDFs.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="ai">
         <a class="project" href="llm-study-agent.html">
           <img src="figures/study-agent.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">02 / Language models</p>
-            <h2>LLM Study Agent <span aria-hidden="true">→</span></h2>
+            <h2>LLM Study Agent <span aria-hidden="true">↗</span></h2>
             <p>A study companion that cites course readings and tests recall.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="data">
         <a class="project" href="maths-score-prediction.html">
           <img src="figures/maths.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">03 / Machine learning</p>
-            <h2>O-Level maths scores <span aria-hidden="true">→</span></h2>
+            <h2>O-Level maths scores <span aria-hidden="true">↗</span></h2>
             <p>Comparing three models on 15,267 labelled exam records.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="robotics">
         <a class="project" href="humanoid-robot-imu.html">
           <img src="figures/imu.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">04 / Robotics</p>
-            <h2>Humanoid robot motion <span aria-hidden="true">→</span></h2>
+            <h2>Humanoid robot motion <span aria-hidden="true">↗</span></h2>
             <p>A graphical interface for collecting inertial sensor readings.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="ai">
         <a class="project" href="semantic-faq-chatbot.html">
           <img src="figures/faq.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">05 / Semantic search</p>
-            <h2>FAQ chatbot <span aria-hidden="true">→</span></h2>
+            <h2>FAQ chatbot <span aria-hidden="true">↗</span></h2>
             <p>Finding a matching answer by meaning instead of exact wording.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="robotics">
         <a class="project" href="vision-and-automation.html">
           <img src="figures/vision.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">06 / Computer vision</p>
-            <h2>Vision and automation <span aria-hidden="true">→</span></h2>
+            <h2>Vision and automation <span aria-hidden="true">↗</span></h2>
             <p>Real-time image processing and messaging tools for 300+ users.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="data">
         <a class="project" href="hdb-resale-prices.html">
           <img src="figures/hdb.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">07 / Regression</p>
-            <h2>HDB resale prices <span aria-hidden="true">→</span></h2>
+            <h2>HDB resale prices <span aria-hidden="true">↗</span></h2>
             <p>Turning lease terms and storey ranges into features for price prediction.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="data">
         <a class="project" href="survival-classification.html">
           <img src="figures/classification.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">08 / Model evaluation</p>
-            <h2>Survival classification <span aria-hidden="true">→</span></h2>
+            <h2>Survival classification <span aria-hidden="true">↗</span></h2>
             <p>Preventing duplicated patient records from inflating evaluation scores.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="software">
         <a class="project" href="telegram-topic-moderator.html">
           <img src="figures/moderator.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">09 / Automation</p>
-            <h2>Telegram topic moderator <span aria-hidden="true">→</span></h2>
+            <h2>Telegram topic moderator <span aria-hidden="true">↗</span></h2>
             <p>Keeping resource topics open to links and media while directing chat elsewhere.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="software">
         <a class="project" href="sg-everyday-deals.html">
           <img src="figures/deals.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">10 / Community software</p>
-            <h2>SG Everyday Deals <span aria-hidden="true">→</span></h2>
+            <h2>SG Everyday Deals <span aria-hidden="true">↗</span></h2>
             <p>Helping people find nearby offers and check the original terms.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="software">
         <a class="project" href="starfall-rng.html">
           <img src="figures/starfall.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">11 / Game development</p>
-            <h2>Starfall RNG <span aria-hidden="true">→</span></h2>
+            <h2>Starfall RNG <span aria-hidden="true">↗</span></h2>
             <p>Two worlds, ten companions and a combat system built in Luau.</p>
           </div>
         </a>
       </li>
-      <li>
+      <li data-topic="software">
         <a class="project" href="3d-portfolio.html">
           <img src="figures/3d-portfolio.svg" width="500" height="340" alt="">
           <div class="info">
             <p class="label">12 / Creative development</p>
-            <h2>3D portfolio preview <span aria-hidden="true">→</span></h2>
+            <h2>3D portfolio preview <span aria-hidden="true">↗</span></h2>
             <p>A WebGL star field with keyboard navigation and a CSS fallback.</p>
           </div>
         </a>
       </li>
     </ol>
   </main>
-  <footer><div class="wrap"><span>© 2026 Jasper Ng Jing Heng</span><a href="../#work">Back to portfolio ↑</a></div></footer>
+  <footer><div class="wrap"><span>© 2026 Jasper Ng</span><a href="../index.html#work">Back to portfolio ↑</a></div></footer>
 </body>
 </html>

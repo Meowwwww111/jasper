@@ -1,0 +1,12 @@
+/* Remap the original chart colours in sRGB. Keep the source SVGs printable.
+   White → charcoal, ink → ivory, indigo → orange, teal → pale blue. */
+@media screen and (forced-colors: none) {
+  img[src*="figures/"] {
+    filter: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22plot%22 color-interpolation-filters=%22sRGB%22%3E%3CfeColorMatrix values=%22-.173 -1.396 .652 0 1.007 -.433 .106 -.731 0 1.148 -.538 .798 -1.363 0 1.201 0 0 0 1 0%22/%3E%3C/filter%3E%3C/svg%3E#plot');
+  }
+
+  /* Starfall already has a dark background. */
+  img[src$="figures/starfall.svg"] {
+    filter: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22stars%22 color-interpolation-filters=%22sRGB%22%3E%3CfeColorMatrix values=%22.115 -.542 1.662 0 -.27 -.118 1.032 .114 0 -.067 -.215 1.739 -.615 0 .04 0 0 0 1 0%22/%3E%3C/filter%3E%3C/svg%3E#stars');
+  }
+}

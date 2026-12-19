@@ -3,45 +3,139 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Woodlands weather video previews · Jasper Ng</title>
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="Explore the six day and night weather scenes from Jasper Ng’s portfolio, set in Woodlands, Singapore.">
+  <title>Woodlands weather scenes · Jasper Ng</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <style>
-    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; background: #0d1627; color: #f6f8fc; }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 85% 0%, #193752 0, transparent 42%), #0d1627; }
-    main { width: min(1120px, calc(100% - 36px)); margin: 0 auto; padding: 54px 0 72px; }
-    header { margin-bottom: 30px; }
-    .eyebrow { color: #9de5e4; font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
-    h1 { margin: 10px 0; font-size: clamp(32px, 6vw, 58px); line-height: 1.02; letter-spacing: -.055em; }
-    header p:last-child { color: #b8c6dc; max-width: 650px; line-height: 1.6; }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-    article { overflow: hidden; border: 1px solid #33445f; border-radius: 18px; background: rgb(23 35 55 / 85%); box-shadow: 0 20px 50px rgb(0 0 0 / 18%); }
-    article:first-child { grid-column: span 2; }
-    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #111b2c; object-fit: cover; }
-    .meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 18px; }
-    h2 { margin: 0; font-size: 18px; }
-    .meta span { color: #afbdd3; font-size: 12px; }
-    a { color: #9de5e4; }
-    footer { margin-top: 28px; color: #a8b6cc; font-size: 13px; }
-    @media (max-width: 650px) { .grid { grid-template-columns: 1fr; } article:first-child { grid-column: auto; } main { padding-top: 32px; } }
+    @font-face { font-family: Inter; font-weight: 100 900; font-display: swap; src: url("assets/fonts/inter.woff2") format("woff2"); }
+    @font-face { font-family: "Space Grotesk"; font-weight: 300 700; font-display: swap; src: url("assets/fonts/space.woff2") format("woff2"); }
+    :root { color-scheme: dark; background: #0b0b0d; color: #f6f5f2; font: 400 16px/1.6 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { width: min(88%, 1250px); margin: auto; }
+    h1, h2, p, figure, fieldset, legend { margin: 0; padding: 0; border: 0; }
+    a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none; font-weight: 500; gap: 10px; }
+    a:hover { color: #ff7945; }
+    :focus-visible, label:has(:focus-visible) { outline: 2px solid #ff672b; outline-offset: 5px; }
+    header, footer { display: flex; justify-content: space-between; align-items: center; min-height: 90px; font-size: 14px; }
+    header { border-bottom: 1px solid #ffffff20; }
+    footer { margin-top: 70px; border-top: 1px solid #ffffff20; color: #acacb1; flex-wrap: wrap; }
+    main { margin-top: clamp(38px, 5vw, 84px); }
+    .label, legend { font: 500 12px/1.5 Menlo, Consolas, ui-monospace, monospace; text-transform: uppercase; letter-spacing: .12em; }
+    .label, h1 span { color: #ff672b; }
+    h1, h2 { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; line-height: 1.1; letter-spacing: -.05em; }
+    h1 { margin-block: 14px 18px; font-size: clamp(42px, 6.25vw, 86px); }
+    .intro { max-width: 58ch; font-size: clamp(16px, 1.3vw, 19px); color: #acacb1; }
+    .player { display: grid; grid-template-columns: minmax(0, 2.5fr) minmax(276px, 1fr); gap: 5%; margin-top: clamp(32px, 4vw, 60px); }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #151517; border-radius: 14px; object-fit: cover; }
+    h2 { margin-block: 18px 6px; font-size: 23px; letter-spacing: -.035em; }
+    figcaption p, legend { color: #acacb1; }
+    figcaption p { font-size: 14px; }
+    fieldset + fieldset { margin-top: 32px; }
+    legend { margin-bottom: 14px; }
+    .options { display: grid; gap: 10px; }
+    .time { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    label {
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      gap: 12px;
+      min-height: 54px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      border: 1px solid #ffffff25;
+      border-radius: 14px;
+    }
+    label:hover { background: #ffffff09; border-color: #ffffff55; }
+    label:has(:checked) { background: #ff672b12; border-color: #ff672b; color: #ff7945; }
+    input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.65; }
+    @media (max-width: 850px) {
+      .player { grid-template-columns: 1fr; gap: 32px; }
+      .conditions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      label { justify-content: center; padding: 0; gap: 7px; font-size: 14px; }
+      fieldset + fieldset { margin-top: 20px; }
+    }
+    @media (max-width: 650px) {
+      body { width: calc(100% - 40px); }
+      header { min-height: 72px; }
+      h1 { font-size: min(10.5vw, 48px); }
+      .options { gap: 6px; }
+      .conditions label { flex-direction: column; gap: 4px; min-height: 74px; }
+      footer { margin-top: 44px; padding-block: 18px; flex-direction: column; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
+  <header>
+    <a href="index.html" aria-label="Jasper Ng, home"><img src="assets/mark.svg" alt="" width="52" height="34"></a>
+    <a href="index.html"><span aria-hidden="true">←</span> Back to portfolio</a>
+  </header>
   <main>
-    <header>
-      <p class="eyebrow">Singapore · Woodlands</p>
-      <h1>Weather background previews</h1>
-      <p>The portfolio uses local time to choose day or night, then adds clear, cloud, or rain conditions in the video itself. Every clip is an 8-second fixed-camera loop.</p>
-    </header>
-    <section class="grid" aria-label="Weather video previews">
-      <article><video controls autoplay muted loop playsinline preload="metadata" poster="assets/jasper-woodlands-sun-start.jpg"><source src="assets/weather-day-clear.mp4?v=3" type="video/mp4"></video><div class="meta"><h2>Day · Clear</h2><span>Warm daylight · gentle moving sunlight</span></div></article>
-      <article><video controls muted loop playsinline preload="metadata" poster="assets/jasper-woodlands-sun-start.jpg"><source src="assets/weather-day-cloud.mp4?v=3" type="video/mp4"></video><div class="meta"><h2>Day · Cloudy</h2><span>Daylight · slow drifting cloud shadows</span></div></article>
-      <article><video controls muted loop playsinline preload="metadata" poster="assets/jasper-woodlands-sun-start.jpg"><source src="assets/weather-day-rain.mp4?v=3" type="video/mp4"></video><div class="meta"><h2>Day · Rain</h2><span>Daylight · rain rendered into the video</span></div></article>
-      <article><video controls muted loop playsinline preload="metadata" poster="assets/jasper-woodlands-night-start.jpg"><source src="assets/weather-night-clear.mp4?v=3" type="video/mp4"></video><div class="meta"><h2>Night · Clear</h2><span>Woodlands at night · steady streetlights</span></div></article>
-      <article><video controls muted loop playsinline preload="metadata" poster="assets/jasper-woodlands-night-start.jpg"><source src="assets/weather-night-cloud.mp4?v=3" type="video/mp4"></video><div class="meta"><h2>Night · Cloudy</h2><span>Night · subtle drifting cloud shadows</span></div></article>
-      <article><video controls muted loop playsinline preload="metadata" poster="assets/jasper-woodlands-night-start.jpg"><source src="assets/weather-night-rain.mp4?v=3" type="video/mp4"></video><div class="meta"><h2>Night · Rain</h2><span>Night · rain rendered into the video</span></div></article>
-    </section>
-    <footer><a href="./">← Back to Jasper’s portfolio</a></footer>
+    <p class="label">Woodlands, Singapore</p>
+    <h1>Weather scenes<span>.</span></h1>
+    <p class="intro">Watch one street in six different conditions. My portfolio clock picks an eight-second loop to match the local weather and time of day.</p>
+    <div class="player">
+      <figure>
+        <video controls muted loop playsinline preload="metadata" aria-labelledby="scene" src="assets/weather-day-clear.mp4" poster="assets/jasper-woodlands-sun-start.jpg"></video>
+        <figcaption aria-live="polite"><h2 id="scene">Day · Clear</h2><p>Warm sunlight falls across the street.</p></figcaption>
+      </figure>
+      <form hidden aria-label="Choose a weather scene" autocomplete="off">
+        <fieldset>
+          <legend>Time of day</legend>
+          <div class="options time">
+            <label><input type="radio" name="time" value="day" checked>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M20 4l-2.3 2.3M6.3 17.7 4 20"/></svg>Day</label>
+            <label><input type="radio" name="time" value="night">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9.5 9.5 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>Night</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Conditions</legend>
+          <div class="options conditions">
+            <label><input type="radio" name="weather" value="clear" checked>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 18h20m-17 3h14M12 2v3M4 6l2 2m14-2-2 2M1 13h3m16 0h3M7 15a5 5 0 0 1 10 0"/></svg>Clear</label>
+            <label><input type="radio" name="weather" value="cloud">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8.5 19A7 7 0 1 1 15 9a5 5 0 1 1 2 10Z"/></svg>Cloudy</label>
+            <label><input type="radio" name="weather" value="rain">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14a6.5 6.5 0 1 1 11-6 4.5 4.5 0 1 1 4 8M9 14l-2 5m6-3-2 5m6-7-2 5"/></svg>Rain</label>
+          </div>
+        </fieldset>
+      </form>
+      <noscript>
+        <p>Other scenes</p>
+        <a href="assets/weather-day-cloud.mp4">Day · Cloudy</a><br>
+        <a href="assets/weather-day-rain.mp4">Day · Rain</a><br>
+        <a href="assets/weather-night-clear.mp4">Night · Clear</a><br>
+        <a href="assets/weather-night-cloud.mp4">Night · Cloudy</a><br>
+        <a href="assets/weather-night-rain.mp4">Night · Rain</a>
+      </noscript>
+    </div>
   </main>
+  <footer><span>© 2026 Jasper Ng</span><a href="index.html#work">Explore my projects <span aria-hidden="true">→</span></a></footer>
+  <script>
+    const descriptions = {
+      'day-clear': 'Warm sunlight falls across the street.',
+      'day-cloud': 'Cloud shadows drift over the buildings.',
+      'day-rain': 'Rain streaks across the view.',
+      'night-clear': 'Streetlights illuminate the road.',
+      'night-cloud': 'Shadows shift under the clouds.',
+      'night-rain': 'Rain falls through the streetlights.'
+    };
+    const form = document.querySelector('form');
+    const clip = document.querySelector('video');
+    form.hidden = false;
+    form.addEventListener('change', () => {
+      const [time, weather] = form.querySelectorAll(':checked');
+      const scene = time.value + '-' + weather.value;
+      const resume = !clip.paused;
+      clip.poster = time.value === 'day' ? 'assets/jasper-woodlands-sun-start.jpg' : 'assets/jasper-woodlands-night-start.jpg';
+      clip.src = 'assets/weather-' + scene + '.mp4';
+      document.querySelector('#scene').textContent = time.labels[0].textContent.trim() + ' · ' + weather.labels[0].textContent.trim();
+      document.querySelector('figcaption p').textContent = descriptions[scene];
+      if (resume) clip.play().catch(() => {});
+      else clip.currentTime = 1;
+    });
+  </script>
 </body>
 </html>
-
