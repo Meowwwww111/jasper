@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jasper Ng Jing Heng — software developer focused on Python, computer vision, automation, and applied AI.">
+  <meta name="description" content="Jasper Ng Jing Heng, Associate AI Engineer at AI Singapore. Explore my projects in machine learning, document processing, computer vision and robotics.">
   <meta name="theme-color" content="#101827">
-  <title>Jasper Ng Jing Heng — AI Software Engineer · Photo-led</title>
+  <title>Jasper Ng Jing Heng — Associate AI Engineer</title>
   <style>
     :root {
       color-scheme: light;
@@ -105,20 +105,27 @@
     .section-intro { max-width: 400px; margin: 0; color: var(--muted); font-size: 14px; }
     .work-section { background: var(--paper); }
     .project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .project-index { margin-top: 28px; border-block: 1px solid var(--line); padding: 17px 0; }
+    .project-index summary { cursor: pointer; font-size: 15px; font-weight: 750; }
+    .project-index ul { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(265px,100%),1fr)); gap: 24px; margin: 22px 0 10px; padding: 0; list-style: none; }
+    .project-index a { font-size: 14px; font-weight: 750; color: #404fbc; }
+    .project-index a:hover, .project-index a:focus-visible { text-decoration: underline; }
+    .project-index small { display: block; color: var(--muted); margin-top: 3px; }
     .project-card { min-height: 304px; display: flex; flex-direction: column; padding: 25px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); box-shadow: 0 12px 36px rgb(23 32 51 / 3%); }
     .project-card:hover { transform: translateY(-4px); box-shadow: 0 22px 44px rgb(23 32 51 / 8%); }
     .project-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 38px; }
-    .project-number { color: #7f8aa0; font-size: 11px; font-weight: 800; letter-spacing: .1em; }
+    .project-number { color: #606c80; font-size: 11px; font-weight: 800; letter-spacing: .1em; }
     .project-symbol { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 14px; color: #4855bf; background: #eff0ff; font-size: 13px; font-weight: 850; transition: transform .24s cubic-bezier(.2,.75,.25,1), box-shadow .24s ease; }
     .project-card:hover .project-symbol { transform: rotate(-7deg) scale(1.08); box-shadow: 0 7px 15px rgb(23 32 51 / 10%); }
-    .project-card:nth-child(2) .project-symbol { color: #147f86; background: #e8f8f7; }
-    .project-card:nth-child(3) .project-symbol { color: #8a59bd; background: #f4edfc; }
+    .project-card:nth-child(3n + 2) .project-symbol { color: #147f86; background: #e8f8f7; }
+    .project-card:nth-child(3n) .project-symbol { color: #8a59bd; background: #f4edfc; }
     .project-type { margin: 0 0 8px; color: #5e6b82; font-size: 10px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
     .project-card h3 { margin: 0; font-size: 21px; line-height: 1.24; letter-spacing: -.035em; }
     .project-card p.description { margin: 12px 0 19px; color: var(--muted); font-size: 13px; }
     .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: auto; }
     .tag { padding: 5px 9px; border-radius: 999px; background: #f1f3f8; color: #4f5a70; font-size: 10px; font-weight: 700; }
     .project-link { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin-top: 17px; color: #4c5ad2; text-decoration: none; font-size: 12px; font-weight: 800; transition: color .18s ease, transform .18s ease; }
+    .section-heading .project-link { flex-shrink: 0; align-self: flex-end; }
     .project-link:hover, .project-link:focus-visible { transform: translateX(3px); }
     .project-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -220,7 +227,6 @@
       .hero-grid { grid-template-columns: 1fr .72fr; gap: 20px; padding-block: 76px 80px; }
       .hero-art { min-height: 300px; }
       .project-grid { grid-template-columns: repeat(2, 1fr); }
-      .project-card:last-child { grid-column: 1 / -1; min-height: 265px; }
       .about-grid { gap: 40px; }
       .education-grid { grid-template-columns: 1fr; }
       .experience-list { grid-template-columns: 1fr; }
@@ -248,7 +254,7 @@
       .section-heading { display: block; }
       .section-intro { margin-top: 13px; }
       .project-grid { grid-template-columns: 1fr; }
-      .project-card, .project-card:last-child { grid-column: auto; min-height: 270px; }
+      .project-card { min-height: 270px; }
       .project-top { margin-bottom: 29px; }
       .about-grid { grid-template-columns: 1fr; gap: 23px; }
       .side-hustle-grid { grid-template-columns: 1fr; }
@@ -316,9 +322,9 @@
     <div class="hero-weather-shade" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">AI software engineer · Singapore</p>
-        <h1>Software shaped by people, built for <span>real-world problems.</span></h1>
-        <p class="hero-copy">Software developer focused on Python, computer vision, automation, and applied AI integrations.</p>
+        <p class="eyebrow">Associate AI Engineer · Singapore</p>
+        <h1>Hi, I’m <span>Jasper Ng.</span></h1>
+        <p class="hero-copy">I work at AI Singapore. My recent projects include a tutor that cites my course notes and a tool that helps reviewers check travel claims against the original documents.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
           <a class="button button-secondary" href="#contact">Get in touch</a>
@@ -341,8 +347,8 @@
     </div>
     <div class="hero-foot">
       <div class="wrap hero-foot-inner">
-        <div class="hero-foot-item"><strong>300+ users</strong><span>reached with custom solutions</span></div>
-        <div class="hero-foot-item"><strong>Python · C++</strong><span>software foundations</span></div>
+        <div class="hero-foot-item"><strong>300+ users</strong><span>of my freelance software</span></div>
+        <div class="hero-foot-item"><strong>Python · C++</strong><span>programming languages</span></div>
         <div class="hero-foot-item"><strong>NTU · Mechanical Engineering</strong><span>Intelligent Manufacturing</span></div>
       </div>
     </div>
@@ -352,33 +358,70 @@
     <section class="work-section" id="work" aria-labelledby="work-title">
       <div class="wrap">
         <div class="section-heading">
-          <div><p class="section-kicker">Selected work</p><h2 id="work-title">Software with a practical edge.</h2></div>
-          <p class="section-intro">A few examples across computer vision, workflow automation, and applied AI integration.</p>
+          <div><p class="section-kicker">Selected work</p><h2 id="work-title">AI and engineering projects</h2></div>
+          <a class="project-link" href="https://github.com/Meowwwww111?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a>
         </div>
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-top"><span class="project-number">01 / COMPUTER VISION</span><span class="project-symbol" aria-hidden="true">CV</span></div>
-            <p class="project-type">Freelance software development</p>
-            <h3>Computer vision &amp; automation</h3>
-            <p class="description">Delivered customized automation and computer vision solutions to more than 300 users.</p>
-            <div class="tags"><span class="tag">Computer vision</span><span class="tag">Automation</span></div>
+            <div class="project-top"><span class="project-number">01 / DOCUMENT PROCESSING</span><span class="project-symbol" aria-hidden="true">RAG</span></div>
+            <p class="project-type">AI Singapore · Team case study</p>
+            <h3>Wayfarer travel claims</h3>
+            <p class="description">I built a workflow that retrieves claims and policy text, then checks Azure OpenAI’s answers against the cited passages. Our team’s prototype matched all 30 expected amounts on a fictional development set before human correction.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Azure</span><span class="tag">React</span></div>
+            <a class="project-link" href="https://github.com/Meowwwww111/Wayfarer_AIAP_CaseStudy/blob/Workflow/POC-part/README.md" target="_blank" rel="noopener noreferrer">Explore the workflow <span aria-hidden="true">↗</span></a>
           </article>
           <article class="project-card">
-            <div class="project-top"><span class="project-number">02 / APPLIED AI</span><span class="project-symbol" aria-hidden="true">AI</span></div>
-            <p class="project-type">Freelance software development</p>
-            <h3>GPT-based tool integrations</h3>
-            <p class="description">Integrated GPT-based tools to support data processing and improve user experience.</p>
-            <div class="tags"><span class="tag">GPT integration</span><span class="tag">Data processing</span><span class="tag">User experience</span></div>
+            <div class="project-top"><span class="project-number">02 / LANGUAGE MODELS</span><span class="project-symbol" aria-hidden="true">LLM</span></div>
+            <p class="project-type">Independent project</p>
+            <h3>LLM Study Agent</h3>
+            <p class="description">I built a tutor for my NLP course that shows the passage behind each explanation. It quizzes me one question at a time and saves the topics I need to revisit.</p>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Azure OpenAI</span></div>
+            <a class="project-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7524779308545069056/" target="_blank" rel="noopener noreferrer">See the study agent <span aria-hidden="true">↗</span></a>
           </article>
           <article class="project-card">
-            <div class="project-top"><span class="project-number">03 / ENGINEERING SOFTWARE</span><span class="project-symbol" aria-hidden="true">IMU</span></div>
-            <p class="project-type">Final-year project</p>
-            <h3>IMU data collection GUI</h3>
-            <p class="description">A graphical interface setup for collecting IMU data as part of my final-year project.</p>
-            <div class="tags"><span class="tag">GUI</span><span class="tag">Data collection</span><span class="tag">Engineering</span></div>
+            <div class="project-top"><span class="project-number">03 / MACHINE LEARNING</span><span class="project-symbol" aria-hidden="true">ML</span></div>
+            <p class="project-type">Regression exercise</p>
+            <h3>O-Level maths scores</h3>
+            <p class="description">I compared three models on exam scores. On 2,291 held-out records, the random forest’s predictions were off by 3.58 marks on average. It identified 77.8% of scores below 50.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span></div>
+            <a class="project-link" href="https://github.com/Meowwwww111/O-Lvl-mathematics-regression" target="_blank" rel="noopener noreferrer">Read the evaluation <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">04 / ROBOTICS</span><span class="project-symbol" aria-hidden="true">IMU</span></div>
+            <p class="project-type">NTU · Final-year project</p>
+            <h3>Humanoid robot motion</h3>
+            <p class="description">To record how a humanoid robot moves, I built a graphical interface for collecting data from its inertial measurement unit (IMU).</p>
+            <div class="tags"><span class="tag">Sensors</span><span class="tag">Data collection</span><span class="tag">GUI</span></div>
             <a class="project-link" href="https://youtube.com/shorts/RctI3QtQyas?feature=share" target="_blank" rel="noopener noreferrer">Watch the project demo <span aria-hidden="true">↗</span></a>
           </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">05 / SEMANTIC SEARCH</span><span class="project-symbol" aria-hidden="true">FAQ</span></div>
+            <p class="project-type">Independent project</p>
+            <h3>FAQ chatbot</h3>
+            <p class="description">I built a chat widget that finds a matching FAQ even when a visitor words the question differently. A Flask API searches sentence embeddings and returns the associated answer.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">FAISS</span><span class="tag">Flask</span></div>
+            <a class="project-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7491199912676794368/" target="_blank" rel="noopener noreferrer">See the chatbot <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">06 / COMPUTER VISION</span><span class="project-symbol" aria-hidden="true">CV</span></div>
+            <p class="project-type">Freelance software development</p>
+            <h3>Vision and automation</h3>
+            <p class="description">I built real-time image processing tools and automated recurring tasks through Telegram and Discord. My freelance software reached 300+ users.</p>
+            <div class="tags"><span class="tag">OpenCV</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span></div>
+            <a class="project-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7208516214980055040/" target="_blank" rel="noopener noreferrer">Related demo · Two-way Telegram bot <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
+        <details class="project-index">
+          <summary>Six more projects on GitHub</summary>
+          <ul>
+            <li><a href="https://github.com/Meowwwww111/AIAP_HDB_Price_Predictor" target="_blank" rel="noopener noreferrer">HDB resale prices <span aria-hidden="true">↗</span></a><small>Linear, Ridge and Lasso regression</small></li>
+            <li><a href="https://github.com/Meowwwww111/cad-survival-classification" target="_blank" rel="noopener noreferrer">Survival classification <span aria-hidden="true">↗</span></a><small>Grouped evaluation with repeated records</small></li>
+            <li><a href="https://github.com/Meowwwww111/AIAP_23A_telebot" target="_blank" rel="noopener noreferrer">Telegram topic moderator <span aria-hidden="true">↗</span></a><small>Python webhooks and Cloud Tasks</small></li>
+            <li><a href="https://github.com/Meowwwww111/SG-Everyday-Deals" target="_blank" rel="noopener noreferrer">SG Everyday Deals <span aria-hidden="true">↗</span></a><small>Searchable directory of promotions</small></li>
+            <li><a href="https://github.com/Meowwwww111/AnimeRNG" target="_blank" rel="noopener noreferrer">Starfall RNG <span aria-hidden="true">↗</span></a><small>A Roblox prototype built in Luau</small></li>
+            <li><a href="https://github.com/Meowwwww111/jasper_3d_portfolio" target="_blank" rel="noopener noreferrer">3D portfolio preview <span aria-hidden="true">↗</span></a><small>React, Three.js and reduced-motion support</small></li>
+          </ul>
+        </details>
       </div>
     </section>
 
@@ -386,18 +429,19 @@
       <div class="wrap about-grid">
         <div>
           <p class="section-kicker">About &amp; skills</p>
-          <h2 id="about-title">Engineering perspective.<br>Software mindset.</h2>
-          <div class="about-note"><span aria-hidden="true">✳</span><span><strong>Applied AI, grounded in engineering.</strong><br>Focused on useful systems, clear workflows, and real-world deployment.</span></div>
+          <h2 id="about-title">From mobile robots to machine learning</h2>
+          <div class="about-note"><span aria-hidden="true">✳</span><span><strong>Languages</strong><br>English · Professional working proficiency<br>Chinese · Intermediate to advanced</span></div>
         </div>
         <div class="about-copy">
-          <p>I’m Jasper, a Mechanical Engineering graduate from Nanyang Technological University, specialising in Intelligent Manufacturing. My experience spans software development, robotics, automation, computer vision, and IoT systems.</p>
-          <p>I enjoy building practical tools and working across software and physical systems—from early prototypes through deployment and support.</p>
+          <p>While studying mechanical engineering at NTU, I interned at QuikBot. There, I set up mobile robots before service and worked with operators to diagnose faults in public spaces.</p>
+          <p>Alongside my degree, I wrote software for clients. Today my work at AI Singapore spans data preparation, model evaluation and deployment.</p>
           <div class="skills" aria-label="Technical skills">
-            <div class="skill-group"><h3>Programming &amp; software engineering</h3><p>Python · C++ · Object-oriented design · API development · Git · Testing &amp; debugging</p></div>
-            <div class="skill-group"><h3>AI, ML &amp; vision</h3><p>Machine learning · Large language models (LLMs) · OpenCV · Computer vision · GPT integrations</p></div>
-            <div class="skill-group"><h3>Data</h3><p>SQL · MySQL · Tableau</p></div>
-            <div class="skill-group"><h3>Systems</h3><p>Automation · ROS · IoT</p></div>
-            <div class="skill-group"><h3>Mechanical engineering</h3><p>Intelligent Manufacturing stream · Engineering design · Robotics</p></div>
+            <div class="skill-group"><h3>Software development</h3><p>Python · C++ · JavaScript · Git · Docker · Testing</p></div>
+            <div class="skill-group"><h3>Machine learning &amp; vision</h3><p>scikit-learn · OpenCV · PyTorch · TensorFlow</p></div>
+            <div class="skill-group"><h3>Language applications</h3><p>Azure OpenAI · FAISS · Retrieval-augmented generation</p></div>
+            <div class="skill-group"><h3>Web applications</h3><p>React · TypeScript · Flask · FastAPI</p></div>
+            <div class="skill-group"><h3>Data &amp; analytics</h3><p>SQL · MySQL · Tableau · Excel</p></div>
+            <div class="skill-group"><h3>Robotics &amp; design</h3><p>ROS · IoT · PLCs · SolidWorks · AutoCAD</p></div>
           </div>
         </div>
       </div>
@@ -406,21 +450,22 @@
     <section class="education-section" id="education" aria-labelledby="education-title">
       <div class="wrap">
         <div class="section-heading">
-          <div><p class="section-kicker">Education</p><h2 id="education-title">Built on engineering fundamentals.</h2></div>
-          <p class="section-intro">A foundation in mechanical engineering, intelligent manufacturing, and aerospace technology.</p>
+          <div><p class="section-kicker">Education</p><h2 id="education-title">Degree, diploma and certificate</h2></div>
         </div>
         <div class="education-grid">
           <article class="education-card">
-            <p class="education-date">2023 — 2026</p>
+            <p class="education-date">Aug 2023 — Jun 2026</p>
             <h3>Nanyang Technological University</h3>
-            <p>Bachelor of Engineering, Mechanical Engineering · Intelligent Manufacturing</p>
-            <p class="education-gpa"><strong>GPA</strong> 4.0</p>
+            <p>Bachelor of Engineering (Mechanical Engineering), Honours (Distinction)</p>
+            <p>Specialisation in the Intelligent Manufacturing Stream</p>
+            <p class="education-gpa"><strong>CGPA</strong> 4.01 / 5.00</p>
           </article>
           <article class="education-card">
-            <p class="education-date">2018 — 2021</p>
+            <p class="education-date">Apr 2018 — May 2021</p>
             <h3>Ngee Ann Polytechnic</h3>
             <p>Diploma in Aerospace Technology · Minor in Business Management</p>
-            <p class="education-gpa"><strong>GPA</strong> 3.6</p>
+            <p>Diploma Plus Certificate in Advanced Engineering Mathematics</p>
+            <p class="education-gpa"><strong>GPA</strong> 3.63 / 4.00</p>
           </article>
         </div>
       </div>
@@ -429,60 +474,59 @@
     <section class="experience-section" id="experience" aria-labelledby="experience-title">
       <div class="wrap">
         <div class="section-heading">
-          <div><p class="section-kicker">Experience</p><h2 id="experience-title">AI, software &amp; engineering.</h2></div>
-          <p class="section-intro">Engineering and deployment experience that informs how I approach software.</p>
+          <div><p class="section-kicker">Experience</p><h2 id="experience-title">Where I’ve worked</h2></div>
         </div>
         <article class="current-role">
           <div class="current-role-header">
-            <div><p class="experience-date">Sep 2026 — Present</p><h3>AI Singapore</h3><p class="experience-role">AI Apprentice</p></div>
+            <div><p class="experience-date">Sep 2026 — Present</p><h3>AI Singapore</h3><p class="experience-role">Associate AI Engineer (AI Apprenticeship Programme)</p></div>
             <span class="current-badge">Current role</span>
           </div>
           <ul class="scope-list">
-            <li><strong>End-to-end AI/ML development</strong> — from data preparation and model development to deployment.</li>
-            <li><strong>Real-world AI projects</strong> — hands-on experience solving industry problems.</li>
-            <li><strong>Machine learning &amp; deep learning</strong> — develop, train, evaluate, and optimise ML models.</li>
-            <li><strong>Computer vision &amp; NLP</strong> — apply AI techniques to image- and language-based problems.</li>
-            <li><strong>MLOps &amp; model deployment</strong> — build and deploy production-ready AI solutions.</li>
-            <li><strong>Data engineering</strong> — data processing, pipelines, and preparation for ML applications.</li>
-            <li><strong>Software engineering</strong> — write maintainable, scalable, production-ready code.</li>
-            <li><strong>AI project experience</strong> — collaborate on practical projects and deliver working AI solutions.</li>
-            <li><strong>Industry readiness</strong> — develop skills for AI/ML engineering roles.</li>
+            <li>I build data pipelines and train models for computer vision and natural language processing.</li>
+            <li>I evaluate model outputs, test how they behave in applications and help prepare them for deployment.</li>
+            <li>For our Wayfarer case study, I built the retrieval-augmented generation workflow for travel claims.</li>
+            <li>Our team compared the workflow with an AI agent and a rules-based Python program using fictional claims.</li>
           </ul>
         </article>
-        <h3 class="history-heading">Previous engineering experience</h3>
+        <h3 class="history-heading">Earlier roles</h3>
         <div class="experience-list">
+          <article class="experience-card">
+            <p class="experience-date">Jan 2024 — Nov 2026</p>
+            <h3>Freelance</h3><p class="experience-role">Software Developer</p>
+            <p>Built computer vision tools, managed MySQL databases and integrated GPT into data processing workflows for clients.</p>
+          </article>
           <article class="experience-card">
             <p class="experience-date">Jul — Aug 2026</p>
             <h3>Gericke Pte Ltd</h3><p class="experience-role">Project Engineer</p>
-            <p>Supported equipment design, project coordination, procurement, and commissioning.</p>
+            <p>Sized process machinery to meet throughput and mixing requirements, compared supplier quotes and coordinated installation and commissioning.</p>
           </article>
           <article class="experience-card">
-            <p class="experience-date">Jan 2024 — May 2026</p>
-            <h3>Freelance</h3><p class="experience-role">Software Developer</p>
-            <p>Built automation, computer vision applications, bots, and GPT-based integrations.</p>
+            <p class="experience-date">2025</p>
+            <h3>QuikBot Technologies</h3><p class="experience-role">ATX Engineer · Part-time</p>
+            <p>Returned to QuikBot for a part-time engineering role after my 2024 internship.</p>
           </article>
           <article class="experience-card">
             <p class="experience-date">May — Jul 2024</p>
             <h3>QuikBot Technologies</h3><p class="experience-role">Engineer Intern</p>
-            <p>Deployed mobile robots and IoT systems, and supported setup, calibration, and diagnostics.</p>
+            <p>Deployed 10+ mobile robots and IoT systems daily in public spaces. Used ROS and IoT tools to calibrate and troubleshoot 5+ robotic systems.</p>
           </article>
           <article class="experience-card">
             <p class="experience-date">Jul 2021 — Jul 2023</p>
             <h3>Singapore Armed Forces</h3><p class="experience-role">Transport Operator · Lance Corporal</p>
-            <p>Operated heavy vehicles and served as an ambulance driver for National Day Parade and Mandai Hill Camp.</p>
+            <p>Drove heavy vehicles and served as an ambulance driver for the National Day Parade and Mandai Hill Camp during National Service.</p>
           </article>
           <article class="experience-card">
             <p class="experience-date">Sep 2020 — Feb 2021</p>
             <h3>Rotork Controls Singapore</h3><p class="experience-role">Workshop Engineer Intern</p>
-            <p>Installed and tested actuators, supported calibration, and prepared project schedules and reports.</p>
+            <p>Installed and tested 50+ actuators. Calibrated and tested 10+ units weekly, prepared Excel schedules and tracked inventory in AX.</p>
           </article>
         </div>
         <div class="other-roles">
           <h3>Part-time &amp; other roles</h3>
           <ul class="other-role-list">
-            <li>Waiter · Paradise Group Holdings (2017)</li><li>Customer Service Crew · Singtel (2017)</li>
+            <li>Waiter · Paradise Group Holdings (Nov — Dec 2016)</li><li>Customer Service Crew · Singtel (Dec 2017)</li>
             <li>First Cook · FatBurger (2018)</li><li>Art-Zoo · Singapore Zoo (2024)</li>
-            <li>ATX Engineer · QuikBot (2025)</li><li>Cashier · Carlsberg, GastroBeats (2025)</li>
+            <li>Cashier · Carlsberg, GastroBeats (2025)</li>
             <li>Tuition Teacher · Freelance</li>
           </ul>
         </div>
@@ -490,7 +534,8 @@
     </section>
 
     <section class="cca-section" id="cca" aria-labelledby="cca-title">
-      <div class="wrap"><p class="section-kicker">Beyond work</p><h2 id="cca-title">Co-curricular activities &amp; hobbies.</h2>
+      <div class="wrap"><p class="section-kicker">Beyond work</p><h2 id="cca-title">Leadership, service and hobbies</h2>
+        <p>At Ngee Ann Polytechnic, I led student groups at two camps, organised a badminton camp and coordinated games for Leo InWave Camp. I also volunteered with Leo Club and took part in the Boys’ Brigade Share-A-Gift collection and delivery.</p>
         <div class="cca-grid"><div class="cca-item"><span class="cca-dot" aria-hidden="true"></span>NTU Windsurfer</div><div class="cca-item"><span class="cca-dot" aria-hidden="true"></span><span>DJ <small>Mandopop · Techno · Hardstyle</small></span></div><div class="cca-item"><span class="cca-dot" aria-hidden="true"></span><span>Volleyball <small>Hobby</small></span></div><div class="cca-item"><span class="cca-dot" aria-hidden="true"></span><span>Badminton <small>Ngee Ann Polytechnic CCA</small></span></div></div>
       </div>
     </section>
@@ -498,18 +543,17 @@
     <section class="side-hustle-section" id="side-hustle" aria-labelledby="side-hustle-title">
       <div class="wrap">
         <div class="section-heading">
-          <div><p class="section-kicker">Side hustles</p><h2 id="side-hustle-title">Ideas beyond engineering.</h2></div>
-          <p class="section-intro">Two small ventures built around community, creativity, and useful finds.</p>
+          <div><p class="section-kicker">Side hustles</p><h2 id="side-hustle-title">My Telegram channels</h2></div>
         </div>
         <div class="side-hustle-grid">
           <article class="side-hustle-card">
             <img class="side-hustle-logo" src="sg-everyday-deals-logo.jpg" alt="SG Everyday Deals logo" width="640" height="640" loading="lazy" decoding="async">
-            <div><h3>SG Everyday Deals</h3><p>Finding useful everyday deals and sharing them with the community through Telegram.</p></div>
+            <div><h3>SG Everyday Deals</h3><p>I share local promotions on Telegram and built a directory that lets people search by area and category.</p></div>
             <a class="side-hustle-link" href="https://t.me/SGEverydayDeals" target="_blank" rel="noopener noreferrer" aria-label="Open SG Everyday Deals on Telegram">Visit Telegram <span aria-hidden="true">↗</span></a>
           </article>
           <article class="side-hustle-card">
             <img class="side-hustle-logo side-hustle-logo--squishy" src="j3-studio-squishy-store.svg" alt="J3 Studio Squishy Store logo" width="640" height="640" loading="lazy" decoding="async">
-            <div><h3>J3 Studio Squishy Store</h3><p>A playful little shop for squishy finds and collectibles.</p></div>
+            <div><h3>J3 Studio Squishy Store</h3><p>A small shop for squishy toys and collectibles. Shoppers can enquire by direct message.</p></div>
             <a class="side-hustle-link" href="https://t.me/j3studioo" target="_blank" rel="noopener noreferrer" aria-label="Visit J3 Studio Squishy Store on Telegram">Visit Telegram <span aria-hidden="true">↗</span></a>
           </article>
         </div>
@@ -520,8 +564,8 @@
       <div class="wrap contact-grid">
         <div>
           <p class="section-kicker">Contact</p>
-          <h2 id="contact-title">Let’s build something useful.</h2>
-          <p>For AI software, computer vision, automation, and engineering opportunities, get in touch.</p>
+          <h2 id="contact-title">Get in touch</h2>
+          <p>I’m interested in AI engineering, computer vision, robotics and automation projects.</p>
         </div>
         <div class="contact-actions">
           <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jinghengng.sg%40gmail.com" target="_blank" rel="noopener noreferrer">jinghengng.sg@gmail.com <span aria-hidden="true">↗</span></a>
