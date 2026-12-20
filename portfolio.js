@@ -74,7 +74,6 @@
 
   const sections = [...nav.querySelectorAll('a')].map(link=>[link,document.querySelector(link.hash)]);
   let previousY = 0;
-  const scene = document.querySelector('.scene');
   function reflectScroll() {
     const y = window.scrollY;
     header.classList.toggle('scrolled',y > 20);
@@ -92,9 +91,6 @@
       nav.querySelector('[aria-current]')?.removeAttribute('aria-current');
       current.setAttribute('aria-current','location');
     }
-    if (root.dataset.motion==='on' && y<innerHeight && !small.matches) {
-      scene.style.translate = '0 ' + (Math.max(0,y)*.14) + 'px';
-    } else scene.style.translate = '';
   }
   window.addEventListener('scroll',reflectScroll,{passive:true});
   window.addEventListener('resize',reflectScroll);
@@ -182,10 +178,16 @@
     reflectScroll();
     document.dispatchEvent(new Event('motionchange'));
   }
-  setMotion(!preference.matches);
+  let paused = false;
+  try { paused = sessionStorage.getItem('jn-paused') === 'true'; } catch {}
+  setMotion(!paused && !preference.matches);
   motion.hidden=false;
-  motion.addEventListener('click',()=>setMotion(root.dataset.motion==='off'));
-  preference.addEventListener('change',()=>setMotion(!preference.matches));
+  motion.addEventListener('click',()=>{
+    paused = root.dataset.motion==='on';
+    try { sessionStorage.setItem('jn-paused', String(paused)); } catch {}
+    setMotion(!paused);
+  });
+  preference.addEventListener('change',()=>setMotion(!paused && !preference.matches));
 
   if ('IntersectionObserver' in window) {
     const reveal = new IntersectionObserver(entries=>{

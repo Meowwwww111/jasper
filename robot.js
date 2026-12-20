@@ -1,8 +1,15 @@
 /* The portfolio companion. All geometry, light panels, and decals are local. */
 (() => {
-  const stage = document.querySelector('.companion');
-  const canvas = stage.querySelector('canvas');
   if (!window.THREE) return;
+  let stage = document.querySelector('.companion');
+  if (!stage) {
+    stage=document.createElement('button');
+    stage.type='button';
+    stage.className='companion';
+    stage.setAttribute('aria-label','Say hello to JN-01. Drag or use arrow keys to rotate.');
+    stage.innerHTML='<canvas aria-hidden="true"></canvas>';
+  }
+  const canvas = stage.querySelector('canvas');
   const T = THREE;
   const pi = Math.PI;
   const tau = 2 * pi;
@@ -158,11 +165,28 @@
     mesh(head,shellGeometry(1.346,.909,.662,2.7),glass,0,-.025,.778);
 
     // Project luminous LED artwork onto the actual front surface of the visor.
-    function eyeMap(happy) {
+    function eyeMap(symbol) {
       return paint(256,384,(c,w,h) => {
         c.translate(w/2,h/2);
         const shape = new Path2D();
-        if (happy) {
+        if (symbol==='scan') {
+          shape.arc(0,0,63,0,tau);
+        } else if (symbol==='heart') {
+          shape.moveTo(0,73);
+          shape.bezierCurveTo(-161,-34,-41,-123,0,-50);
+          shape.bezierCurveTo(41,-123,161,-34,0,73);
+        } else if (symbol==='spark') {
+          for (let i=0;i<=8;i++) {
+            const r=i%2 ? 27 : 78;
+            shape.lineTo(r*cos(i*pi/4),r*sin(i*pi/4));
+          }
+        } else if (symbol==='music') {
+          for (let i=-1;i<=1;i++) {
+            const h = i===0 ? 92 : 45;
+            shape.moveTo(i*56,-h);
+            shape.lineTo(i*56,h);
+          }
+        } else if (symbol==='happy') {
           shape.moveTo(-78,28);
           shape.quadraticCurveTo(0,-140,78,28);
         } else {
@@ -171,7 +195,8 @@
         }
         c.lineCap = 'round';
         for (const [width,color,blur] of [[105,'#ff4800',50],[91,'#ff7000',22],[77,'#ffae43',9],[66,'#ffeab1',0]]) {
-          c.lineWidth = happy ? width*.47 : width;
+          c.lineWidth = width * (symbol==='open' ? 1 : symbol==='happy' ? .47 : .38);
+          c.lineJoin = 'round';
           c.shadowBlur = blur;
           c.strokeStyle = c.shadowColor = color;
           c.stroke(shape);
@@ -181,18 +206,18 @@
         for (let i=-192;i<192;i+=6) c.fillRect(-128,i,256,1.35);
       });
     }
-    const open = eyeMap(false), happy = eyeMap(true);
+    const displays=Object.fromEntries(['open','happy','scan','heart','spark','music'].map(id=>[id,eyeMap(id)]));
     const eyes = [-1,1].map(side => {
       const surface = new T.PlaneGeometry(.805,1.21,18,24);
-      const mat = new T.MeshBasicMaterial({map:open, transparent:true, depthWrite:false});
+      const mat = new T.MeshBasicMaterial({map:displays.open, transparent:true, depthWrite:false});
       const eye = mesh(head,surface,mat);
       const {position, uv} = surface.attributes;
       let previous = '';
-      return (lookX,lookY,lid,smile) => {
-        const state = [lookX, lookY, lid,smile].join();
+      return (lookX,lookY,lid,display) => {
+        const state = [lookX, lookY, lid,display].join();
         if (previous === state) return;
         previous = state;
-        eye.material.map = smile ? happy : open;
+        eye.material.map = displays[display];
         for (let i=0;i<position.count;i++) {
           const x = (uv.getX(i)-.5)*.805 + side*.508 + lookX;
           const y = (uv.getY(i)-.5)*1.21*lid + lookY;
@@ -320,8 +345,8 @@
       mesh(head,merged,material);
       for (const part of parts) { part.removeFromParent(); part.geometry.dispose(); }
     }
-    return (x,y,blink,smile,pulse) => {
-      for (const update of eyes) update(x,y,blink,smile);
+    return (x,y,blink,display,pulse) => {
+      for (const update of eyes) update(x,y,blink,display);
       beacon.material.opacity = .68+pulse*.26;
       jet.material.opacity = .57+pulse*.13;
     };
@@ -345,24 +370,28 @@
     const expression = buildRobot(head);
     head.rotation.order='YXZ';
 
-    let frame, last=0, time=0, active=true, ready=false;
+    let frame, last=0, time=0, ready=false;
     let origin=null, yaw=0, pitch=0, spin=0, nod=0, aimX=0, aimY=0, x=0, y=0;
+    let pointer=null;
     let activated = -10, keyboardHold = 0, moved=false;
-    let still = document.documentElement.dataset.motion === 'off';
     const clamp = T.MathUtils.clamp;
     const wrap = a => Math.atan2(sin(a),cos(a));
 
     function requestDraw() {
-      if (!frame && active && !document.hidden && !context.isContextLost()) {
+      if (!frame && !document.hidden && !context.isContextLost()) {
         frame = requestAnimationFrame(draw);
       }
     }
-    function size() {
-      const width = canvas.clientWidth;
+    const travel = window.mountCompanion(stage,requestDraw);
+    let still = document.documentElement.dataset.motion === 'off';
+    const expressions={work:'scan',about:'happy',experience:'spark',education:'spark',
+      cca:'music','side-hustle':'happy',contact:'heart',weather:'happy'};
+    // A few fixed buffer sizes avoid reallocating the WebGL surface per scroll event.
+    function resolution(width) {
       if (!width) return;
-      const resolution = Math.min(1440, Math.round(width * Math.min(devicePixelRatio,2)));
-      if (canvas.width !== resolution) renderer.setSize(resolution,resolution,false);
-      requestDraw();
+      const pixels = width*Math.min(devicePixelRatio,2);
+      const size = [192,384,576,768,1024,1280,1440].find(n=>n>=pixels) || 1440;
+      if (canvas.width!==size) renderer.setSize(size,size,false);
     }
     function draw(now) {
       frame = 0;
@@ -370,6 +399,15 @@
       last = now;
       time += dt;
       const t = still ? 0 : time;
+      const pose=travel(time,dt);
+      resolution(pose.width);
+      const {progress,velocity,reaction,section}=pose;
+      if (pointer && !origin && !still) {
+        const nx=pointer.x/innerWidth*2-1;
+        const ny=1-pointer.y/innerHeight*2;
+        aimX=clamp(nx*(1-progress)+(pointer.x-pose.centerX)/innerWidth*1.7*progress,-1,1);
+        aimY=clamp(ny*(1-progress)+(pose.centerY-pointer.y)/innerHeight*1.7*progress,-1,1);
+      }
       const age = time - activated;
       const smile = age < 1.25;
       const jump = still || !smile ? 0 : sin(age*8)*Math.exp(-age*3.4);
@@ -382,19 +420,26 @@
       pitch += (nod-pitch)*follow;
       x += (aimX-x)*follow;
       y += (aimY-y)*follow;
-      head.rotation.set(.127 + pitch - y*.137 + .027*sin(t*1.6) - jump*.26,
-        -.51 + yaw + x*.235 + .038*sin(t*1.06),
-        -.194 + .031*cos(t*1.27) - x*.045 - jump*.13);
-      head.position.y = .064*sin(t*1.95)+jump*.37;
+      const beat = section==='cca' ? sin(t*6) : 0;
+      const attention=still ? 0 : pose.aim;
+      const turn=progress*(.16+.72*clamp((.60-pose.centerX/innerWidth)*3.3,0,1));
+      const gaze=clamp(y*.7+attention*.5-velocity*.45,-1,1);
+      const tilt=section==='about' || section==='side-hustle' ? .22 : .09;
+      head.rotation.set(.127 + pitch - gaze*.23 + .027*sin(t*1.6) - jump*.26 + reaction*.14,
+        -.51 + turn + yaw + x*(.235+.12*progress) + .038*sin(t*1.06) + velocity*.18,
+        -.194 + .031*cos(t*1.27) - x*.045 - jump*.13 + tilt*progress - velocity*.24 + beat*.08);
+      head.position.y = .064*sin(t*1.95)+jump*.37+beat*.045+reaction*.11;
       const blink = Math.min(1, .076 + Math.abs((t+.45)%4.1-2.05)*10);
-      expression(.069*x, .08*y, blink, smile, sin(t*3));
+      const display=smile ? (expressions[section] || 'happy') :
+        reaction>.13 && section ? expressions[section] : 'open';
+      expression(.078*x, .09*gaze, blink, display, sin(t*3)+reaction);
       renderer.render(scene,camera);
       if (!ready) {
         ready = true;
         stage.classList.add('rendered');
         stage.disabled = false;
       }
-      if (!still || smile) requestDraw();
+      if ((!still || smile) && !document.querySelector('dialog[open]')) requestDraw();
     }
     function greet() {
       activated=time;
@@ -407,19 +452,20 @@
       origin = {x:event.clientX,y:event.clientY,spin:yaw,nod:pitch,id:event.pointerId};
       moved=false;
       aimX=aimY=0;
+      pointer=null;
     });
     window.addEventListener('pointermove',event => {
-      if (!active || !event.isPrimary) return;
+      if (!event.isPrimary) return;
       if (origin) {
         if (origin.id !== event.pointerId) return;
         const dx=event.clientX-origin.x, dy=event.clientY-origin.y;
         if (Math.hypot(dx,dy)>5) moved=true;
-        spin=origin.spin+dx*6/stage.clientWidth;
-        nod=clamp(origin.nod+dy*3/stage.clientWidth,-.65,.65);
+        const diameter=stage.getBoundingClientRect().width;
+        spin=origin.spin+dx*6/diameter;
+        nod=clamp(origin.nod+dy*3/diameter,-.65,.65);
         requestDraw();
       } else if (!still && event.pointerType==='mouse') {
-        aimX=clamp(event.clientX/innerWidth*2-1,-1,1);
-        aimY=clamp(1-event.clientY/innerHeight*2,-1,1);
+        pointer={x:event.clientX,y:event.clientY};
       }
     },{passive:true});
     function release(event) {
@@ -443,18 +489,17 @@
       keyboardHold=time+1.7;
       requestDraw();
     });
-    document.addEventListener('mouseleave',()=>{ aimX=aimY=0; });
+    document.addEventListener('mouseleave',()=>{ pointer=null; aimX=aimY=0; });
     document.addEventListener('motionchange',() => {
       still = document.documentElement.dataset.motion === 'off';
       aimX=aimY=spin=nod=0;
+      pointer=null;
       requestDraw();
     });
     document.addEventListener('visibilitychange',requestDraw);
-    new IntersectionObserver(([entry])=>{
-      active=entry.isIntersecting;
-      if (active) requestDraw();
-    }).observe(stage);
-    new ResizeObserver(size).observe(stage);
+    // The robot stays in view as the hero scrolls away. A modal can cover it.
+    document.addEventListener('toggle',requestDraw,true);
+    new ResizeObserver(requestDraw).observe(stage);
     canvas.addEventListener('webglcontextlost',() => {
       ready=false;
       stage.classList.remove('rendered');
@@ -465,7 +510,7 @@
       scene.environment=makeStudio(renderer);
       requestDraw();
     });
-    size();
+    requestDraw();
   }
   const context = canvas.getContext('webgl2',{alpha:true,antialias:true});
   if (context) start(context);
