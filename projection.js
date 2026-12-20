@@ -171,7 +171,45 @@ window.createProjection = function createProjection(canvas) {
     pin([0,29,11],3);
   }
 
-  const icons = {work:layers, about:atom, experience:gear, education:cap, cca:equalizer, 'side-hustle':plane, contact:envelope};
+  // The landing page keeps its orbital scene when JN-01 moves to chat.
+  // A Fibonacci sphere spaces the nodes evenly. Connect neighbours once.
+  let nodes, edges;
+  function network(t) {
+    if (!nodes) {
+      nodes = Array.from({length:300}, (_,i) => {
+        const y = 1 - (i+.5)/150;
+        const theta = i*2.399963 + .05*sin(i*7);
+        const r = 68*Math.sqrt(1-y*y);
+        return [r*cos(theta), 68*y, r*sin(theta)];
+      });
+      edges=[];
+      nodes.forEach(([x,y,z],i) => {
+        for (let j=0;j<i;j++) {
+          const [u,v,w]=nodes[j];
+          if ((x-u)**2+(y-v)**2+(z-w)**2<340) edges.push([i,j]);
+        }
+      });
+    }
+    const turn=t*.13, tilt=.27*sin(t*.31);
+    camera(turn,tilt,-.22);
+    const dots=nodes.map(([x,y,z])=>[...project([x,y,z]),((z*cos(turn)-x*sin(turn))*cos(tilt)-y*sin(tilt))/68]);
+    ctx.strokeStyle='#ff833c';
+    for (const [i,j] of edges) {
+      const [x,y,d]=dots[i], [u,v]=dots[j];
+      ctx.globalAlpha=.24+.19*d;
+      ctx.lineWidth=.26;
+      ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(u,v); ctx.stroke();
+    }
+    dots.forEach(([x,y,d],i)=>{
+      const bright=(1+sin(t*1.5+i*7))*.5;
+      if (d>0 && i%9===0) { pin(nodes[i],.7+bright*.6); return; }
+      ctx.fillStyle=d>.3 ? '#ffd49f' : '#ff7533';
+      ctx.globalAlpha=.56+.37*d;
+      ctx.beginPath(); ctx.arc(x,y,.47+.24*d+.23*bright,0,tau); ctx.fill();
+    });
+  }
+
+  const icons = {network, work:layers, about:atom, experience:gear, education:cap, cca:equalizer, 'side-hustle':plane, contact:envelope};
   return function draw(sectionId, seconds, reaction=0, index=0) {
     const size = canvas.width/200;
     ctx.clearRect(0,0,canvas.width,canvas.height);

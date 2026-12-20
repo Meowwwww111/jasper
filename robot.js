@@ -439,8 +439,12 @@
         stage.classList.add('rendered');
         stage.disabled = false;
       }
-      if ((!still || smile) && !document.querySelector('dialog[open]')) requestDraw();
+      if ((!still || smile) && !document.querySelector('dialog[open]:not(#jn-chat)')) requestDraw();
     }
+    document.addEventListener('jn-reply',()=>{
+      if (!still) activated=time;
+      requestDraw();
+    });
     function greet() {
       activated=time;
       stage.dispatchEvent(new CustomEvent('robot-greeting',{bubbles:true}));

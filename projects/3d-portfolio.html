@@ -13,8 +13,10 @@
   <script defer src="projects.js"></script>
   <link rel="stylesheet" href="../companion.css">
   <script defer src="../assets/vendor/three.min.js"></script>
-  <script defer src="../companion.js"></script>
-  <script defer src="../robot.js?v=tour"></script>
+  <script defer src="../companion.js?v=chat"></script>
+  <script defer src="../robot.js?v=chat"></script>
+  <link rel="stylesheet" href="../chat/chat.css">
+  <script type="module" src="../chat/chat.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -56,6 +58,11 @@
         <section>
           <h2>How it differs from this site</h2>
           <p>The star field belongs to my earlier React prototype. On the current homepage you can rotate a 3D robot and open the weather viewer from the Singapore clock. The illustration shows the two rendering paths in the prototype.</p>
+        </section>
+        <section id="jn01">
+          <h2>How JN-01 answers questions</h2>
+          <p>Try asking the robot in the bottom right, “What did Jasper build for Wayfarer?” Open the source under the answer to check my contribution against the case study.</p>
+          <p>JN-01 searches public portfolio passages in your browser. Keyword search works immediately. Under AI options, you can add MiniLM to match questions by meaning. On supported devices, the browser’s language model can draft an answer from the retrieved passages. If the draft fails a source check, JN-01 shows a reviewed answer instead.</p>
         </section>
       </article>
       <aside aria-label="Project details">

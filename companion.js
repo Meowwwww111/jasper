@@ -1,5 +1,4 @@
-// One WebGL model travels from its measured hero position to the reading area.
-// The story pages share the same renderer in a smaller, sticky masthead.
+// The hologram follows the reading position. Chat anchors JN-01 independently.
 window.mountCompanion = function mountCompanion(stage, requestDraw) {
   const root = document.documentElement;
   const anchor = document.querySelector('.scene');
@@ -122,6 +121,7 @@ window.mountCompanion = function mountCompanion(stage, requestDraw) {
     const y=Math.max(0,scrollY), h=innerHeight;
     const still=root.dataset.motion==='off';
     const desktop=anchor && wide.matches;
+    const chat=root.classList.contains('has-chat');
     pose.velocity=still ? 0 : clamp(pose.velocity+(y-lastY)/140,-1,1);
     lastY=y;
     let current = null;
@@ -181,7 +181,9 @@ window.mountCompanion = function mountCompanion(stage, requestDraw) {
       flight.style.width=heroSize+'px';
       pose.progress=progress;
       const projection=desktop && current ? smooth((progress-.76)/.24) : 0;
-      projecting=projection>0 || (compactIcon && !!current);
+      const heroGraphic = chat && !current && progress < .85;
+      projecting=heroGraphic || projection>0 || (compactIcon && !!current);
+      flight.classList.toggle('hero-graphic',heroGraphic);
       flight.style.setProperty('--projection',compactIcon && current ? 1 : projection);
       flight.style.setProperty('--label-size',clamp(innerWidth*.008,10.5,12)*heroSize/width+'px');
       root.style.setProperty('--home-strength',1-smooth(progress*2.2));
@@ -189,7 +191,7 @@ window.mountCompanion = function mountCompanion(stage, requestDraw) {
       root.style.setProperty('--lane-x',laneX+'px');
       // Keep hero links clear as they pass behind the descending companion.
       const shift=desktop && !still ? smooth(y/(h*.34)) : 0;
-      foot.style.setProperty('--weather-x',-nav.width*.31*shift+'px');
+      foot.style.setProperty('--weather-x',chat ? '0px' : -nav.width*.31*shift+'px');
       foot.style.setProperty('--scroll-x',-nav.width*.16*shift+'px');
     } else {
       const rect=stage.getBoundingClientRect();
@@ -262,10 +264,16 @@ window.mountCompanion = function mountCompanion(stage, requestDraw) {
       const y=(pose.centerY-width*.5).toFixed(2);
       const transform='translate3d('+x+'px,'+y+'px,0) scale('+width/heroSize+')';
       if (transform!==lastTransform) flight.style.transform=lastTransform=transform;
-      if (projecting && activeSection && (lastProjection<0 || (still && changed) || time-lastProjection>.033)) {
-        drawProjection(activeSection,still ? 0 : time,pose.reaction,index);
+      if (projecting && (lastProjection<0 || (still && changed) || time-lastProjection>.033)) {
+        drawProjection(activeSection || 'network',still ? 0 : time,pose.reaction,index);
         lastProjection=time;
       }
+    }
+    if (stage.classList.contains('jn-launch')) {
+      const box = stage.getBoundingClientRect();
+      pose.centerX = box.left + box.width/2;
+      pose.centerY = box.top + box.height/2;
+      pose.width = box.width;
     }
     return pose;
   }
